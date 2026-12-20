@@ -23,6 +23,7 @@ body { margin:0; font-family:"ZAKON", Georgia, "Times New Roman", serif; backgro
 .hero .stat { background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.26); border-radius:10px; padding:8px 12px; font-size:14px; backdrop-filter:blur(3px); }
 .hero .stat b { color:#bfe6ff; }
 .wrap { max-width:1240px; margin:0 auto; padding:0 20px; }
+.mix-delivery { background:#fff4f4; border-top:1px solid #f3c9c9; border-bottom:1px solid #f3c9c9; color:#c62828; font-weight:700; text-align:center; padding:13px 20px; font-size:clamp(14.5px,1.8vw,17px); line-height:1.4; }
 .bar { background:#e1f0fc; border-bottom:1px solid #bcd9f0; padding:12px 0; font-size:14px; }
 .bar .wrap { display:flex; gap:8px 18px; flex-wrap:wrap; align-items:center; justify-content:center; text-align:center; }
 .bar b { color:#0f4470; }
@@ -121,6 +122,7 @@ footer a { color:#fff; }
   <span class="sub">Kompletny zestaw: 24 repliki ASG (7× M4, 6× MP5, 11× AK) + wiatrówka, akumulatory i ładowarki — 25 sztuk broni i wszystko, czego potrzebujesz, żeby od razu ruszyć z grami i wynajmem. Przy zakupie całości — 20 masek gratis. Zaproponuj swoją cenę za całość — spróbujemy się dogadać.</span>
   <a class="go" href="#propozycja">Zaproponuj swoją cenę →</a>
 </div></div>
+<div class="mix-delivery">Przy zakupie całego MIX — dowozimy do Wrocławia lub Poznania (województwa dolnośląskie i wielkopolskie)!</div>
 <div class="bar"><div class="wrap">
   <span><b>Ceny bez transportu:</b> dostawę wyceniamy osobno według ceny kuriera od drzwi do drzwi. Odbiór osobisty możliwy w: Odolanów, Ostrów, Kalisz, Syców.</span>
   <span><b>Kup całość:</b> wszystkie 32 pozycje jednym lotem — 100% gotowy sprzęt na grę dla 20–25 uczestników (gotowy biznes). Zaproponuj swoją cenę za całość, spróbujemy się dogadać. Sprzedane pozycje (№21) nie wchodzą w skład lotu — pozostaje 32 z 33 pozycji. Skrzynie amunicyjne (№34–35) i magazynki dostępne osobno.</span>
@@ -962,7 +964,8 @@ if (mixForm) {
           Źródło: 'https://fayna-digital.github.io/fayna-product-hub/'
         })
       });
-      if (!response.ok) throw new Error('HTTP ' + response.status);
+      const payload = await response.json().catch(() => ({}));
+      if (!response.ok || String(payload.success) === 'false') throw new Error(payload.message || ('HTTP ' + response.status));
       mixForm.reset();
       result.className = 'result ok';
       result.textContent = 'Dziękujemy! Propozycja wysłana — odezwiemy się na podany kontakt.';
