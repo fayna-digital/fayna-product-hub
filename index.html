@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wyprzedaż z likwidacji firmy — sprzęt ASG</title>
-<meta name="description" content="Sprzęt ASG z likwidacji firmy: repliki M4, MP5, AK, wiatrówka, akumulatory, ładowarki, skrzynie amunicyjne. 35 pozycji, ceny i zdjęcia.">
+<meta name="description" content="Sprzęt ASG z likwidacji firmy: repliki M4, MP5, AK, wiatrówka, akumulatory, ładowarki, skrzynie amunicyjne. 39 pozycji, ceny i zdjęcia.">
 <style>
 :root { --bg:#f5f4f0; --card:#fff; --ink:#141414; --mut:#666; --line:#e3e1da; --acc:#e8590c; --acc2:#ffb400; }
 * { box-sizing:border-box; }
@@ -56,43 +56,49 @@ footer a { color:#fff; }
 .lb .prev { left:4px; } .lb .next { right:4px; }
 .hidden { display:none !important; }
 @media (max-width:600px) { .hero h1 { font-size:26px; } .grid { grid-template-columns:1fr; } }
+
+.card.sold { border:2px solid #c62828; box-shadow:0 0 0 1px rgba(198,40,40,.15); }
+.card.sold .cover img { filter:grayscale(.45); opacity:.82; }
+.card.sold .cover::after { content:"SPRZEDANE"; position:absolute; left:0; right:0; top:38%; background:#c62828; color:#fff; font-weight:800; letter-spacing:.12em; text-align:center; padding:10px 0; font-size:15px; transform:rotate(-4deg); }
+.card.sold .price s { color:#c62828; }
+.card.sold h3 { color:#8e1c1c; }
+.badge.b-sold { background:#c62828; color:#fff; }
+.price .sold-note { color:#c62828; font-size:14px; font-weight:800; letter-spacing:.04em; }
 </style>
 </head>
 <body>
 <header class="hero"><div class="wrap">
   <h1>Wyprzedaż z likwidacji firmy — sprzęt ASG</h1>
-  <p>Repliki ASG (Specna Arms, Golden Eagle), wiatrówka, akumulatory, ładowarki i skrzynie amunicyjne z jednej partii. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Wszystko sprawdzone, opisane i sfotografowane.</p>
+  <p>Repliki ASG (Specna Arms, Golden Eagle), wiatrówka, akumulatory, ładowarki, magazynki i skrzynie amunicyjne z jednej partii. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Wszystko sprawdzone, opisane i sfotografowane.</p>
   <div class="stats">
-    <span class="stat"><b>35</b> pozycji</span>
-    <span class="stat">razem: <b>11 715 zł</b></span>
-    <span class="stat">całość (33 poz.): <b>10 280 zł</b> (−10%)</span>
+    <span class="stat"><b>38</b> dostępnych pozycji</span>
+    <span class="stat">razem: <b>15 233 zł</b></span>
+    <span class="stat">całość (32 poz.): <b>11 160 zł</b> (−10%)</span>
     <span class="stat">replika ASG: <b>18+</b></span>
   </div>
 </div></header>
 <div class="bar"><div class="wrap">
-  <span><b>Kup całość:</b> wszystkie 33 pozycje jednym lotem — <b>10 280 zł</b> (−10% od sumy 11 425 zł). Skrzynie amunicyjne (№34–35) dostępne osobno.</span>
-  <span><b>Kontakt:</b> WhatsApp / tel. <a href="https://wa.me/48573134144">+48 573 134 144</a> · <a href="mailto:admin@campscout.eu">admin@campscout.eu</a></span>
+  <span><b>Kup całość:</b> wszystkie 32 pozycje jednym lotem — <b>11 160 zł</b> (−10% od sumy 12 408 zł). Sprzedane pozycje (№21) nie wchodzą w skład lotu — pozostaje 32 z 33 pozycji. Skrzynie amunicyjne (№34–35) i magazynki dostępne osobno.</span>
+  <span><b>Kontakt:</b> WhatsApp / tel. <a href="https://wa.me/48573134144">+48 573 134 144</a> · <a href="mailto:admin@campscout.team">admin@campscout.team</a></span>
 </div></div>
 <div class="wrap">
-  <div class="filters" role="group" aria-label="Filtruj"><button class="chip" type="button" data-f="all">Wszystko</button><button class="chip" type="button" data-f="m4">Karabinki M4</button><button class="chip" type="button" data-f="mp5">Pistolet maszynowy MP5</button><button class="chip" type="button" data-f="ak">Karabinki AK</button><button class="chip" type="button" data-f="air">Wiatrówka</button><button class="chip" type="button" data-f="aku">Akumulatory</button><button class="chip" type="button" data-f="lad">Ładowarki</button><button class="chip" type="button" data-f="box">Skrzynie amunicyjne</button></div>
+  <button class="chip" type="button" data-f="all">Wszystko</button><button class="chip" type="button" data-f="m4">Karabinki M4</button><button class="chip" type="button" data-f="mp5">Pistolet maszynowy MP5</button><button class="chip" type="button" data-f="ak">Karabinki AK</button><button class="chip" type="button" data-f="air">Wiatrówka</button><button class="chip" type="button" data-f="aku">Akumulatory</button><button class="chip" type="button" data-f="lad">Ładowarki</button><button class="chip" type="button" data-f="mag">Magazynki</button><button class="chip" type="button" data-f="box">Skrzynie amunicyjne</button>
   <div class="count" id="count"></div>
   <main class="grid" id="grid">
 <article class="card" data-cat="m4" data-bn="1">
   <button class="cover" type="button" data-g="g1" aria-label="Pokaż zdjęcia: Replika ASG Specna Arms M4A1 – używana, nr C069010">
     <img loading="lazy" src="photos/01/01.jpg?v=2" alt="Replika ASG Specna Arms M4A1 – używana, nr C069010">
     <span class="num">№1</span>
-    <span class="more">+2</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Karabinki M4</span></div>
     <h3>Replika ASG Specna Arms M4A1 – używana, nr C069010</h3>
     <div class="meta">nr C069010, 00426248 · ozn. 310</div>
-    <div class="price">450 zł</div>
-    <p class="desc">Klasyczna M4A1 od Specna Arms — znajoma sylwetka, kolba teleskopowa i szyna RIS, na której zmieścisz chwyt przedni, latarkę czy kolimator. Leży w rękach pewnie i naturalnie, a obsługa jest tak intuicyjna, jak w oryginale. Replika używana, z normalnymi śladami gry, bez zgłoszonych usterek. Numer seryjny na korpusie: C069010; oznaczenie magazynowe: 310. W zestawie replika i magazynek. Dobry wybór na pierwszy własny karabin albo pewny zapas na poligon. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">489 zł</div>
+    <p class="desc">Klasyczna M4A1 od Specna Arms — znajoma sylwetka, kolba teleskopowa i szyna RIS, na której zmieścisz chwyt przedni, latarkę czy kolimator. Leży w rękach pewnie i naturalnie, a obsługa jest tak intuicyjna, jak w oryginale. Replika używana, z normalnymi śladami gry, bez zgłoszonych usterek. Numer seryjny na korpusie: C069010; oznaczenie magazynowe: 310. W zestawie replika i magazynek. Dobry wybór na pierwszy własny karabin albo pewny zapas na poligon. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>brak zgłoszonych usterek; widoczne ślady użytkowania</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>brak zgłoszonych usterek; widoczne ślady użytkowania</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/01/01.jpg?v=2" alt=""><img loading="lazy" src="photos/01/02.jpg?v=2" alt=""><img loading="lazy" src="photos/01/03.jpg?v=2" alt=""><img loading="lazy" src="photos/01/04.jpg?v=2" alt=""></div>
   </div>
@@ -107,12 +113,10 @@ footer a { color:#fff; }
     <div class="top"><span class="badge">Karabinki M4</span><span class="badge b-warn">uwaga: defekt</span></div>
     <h3>Replika ASG Specna Arms M4A1 – używana, nr C064463</h3>
     <div class="meta">nr C064463, 00387949 · ozn. 332</div>
-    <div class="price">390 zł</div>
-    <p class="desc">Specna Arms M4A1 — kolba teleskopowa, magazynek i uniwersalna sylwetka, którą dopasujesz do siebie w kilka sekund. Replika używana, z widocznymi śladami gry; na kolbie brakuje gumowej stopki (nakładki) — to drobny element, który nie wpływa na działanie repliki i łatwo go uzupełnić. Numer seryjny na korpusie: C064463; oznaczenie magazynowe: 332. W zestawie replika i magazynek. Solidna baza do weekendowych gier bez przepłacania. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">429 zł</div>
+    <p class="desc">Specna Arms M4A1 — kolba teleskopowa, magazynek i uniwersalna sylwetka, którą dopasujesz do siebie w kilka sekund. Replika używana, z widocznymi śladami gry; na kolbie brakuje gumowej stopki (nakładki) — to drobny element, który nie wpływa na działanie repliki i łatwo go uzupełnić. Numer seryjny na korpusie: C064463; oznaczenie magazynowe: 332. W zestawie replika i magazynek. Solidna baza do weekendowych gier bez przepłacania. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>brak gumowej stopki (nakładki) na kolbie — widoczne na zdjęciach; poza tym brak zgłoszonych usterek</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>brak gumowej stopki (nakładki) na kolbie — widoczne na zdjęciach; poza tym brak zgłoszonych usterek</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/02/01.jpg?v=2" alt=""><img loading="lazy" src="photos/02/02.jpg?v=2" alt=""><img loading="lazy" src="photos/02/03.jpg?v=2" alt=""><img loading="lazy" src="photos/02/04.jpg?v=2" alt=""></div>
   </div>
@@ -121,18 +125,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g3" aria-label="Pokaż zdjęcia: Replika ASG Golden Eagle MP5 SD – używana, nr 18">
     <img loading="lazy" src="photos/03/01.jpg?v=2" alt="Replika ASG Golden Eagle MP5 SD – używana, nr 18">
     <span class="num">№3</span>
-    <span class="more">+4</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Pistolet maszynowy MP5</span><span class="badge b-warn">uwaga: defekt</span></div>
     <h3>Replika ASG Golden Eagle MP5 SD – używana, nr 18</h3>
     <div class="meta">ozn. 18</div>
-    <div class="price">410 zł</div>
-    <p class="desc">MP5 SD od Golden Eagle — kultowy kształt ze zintegrowanym tłumikiem i stałą kolbą, który na CQB robi wrażenie samym wyglądem. Bateria wyprowadzona do przodu z kolby: więcej miejsca na większy akumulator i wygodniejsza obsługa. Replika używana, z normalnymi śladami gry; na kolbie brakuje gumowej stopki, widać też ślady kleju po jej mocowaniu — to kosmetyka, która nie wpływa na działanie. Oznaczenie magazynowe na kolbie: 18. W zestawie replika i magazynek. Dla gracza, który lubi szybkie wejścia i bliski dystans. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">449 zł</div>
+    <p class="desc">MP5 SD od Golden Eagle — kultowy kształt ze zintegrowanym tłumikiem i stałą kolbą, który na CQB robi wrażenie samym wyglądem. Bateria wyprowadzona do przodu z kolby: więcej miejsca na większy akumulator i wygodniejsza obsługa. Replika używana, z normalnymi śladami gry; na kolbie brakuje gumowej stopki, widać też ślady kleju po jej mocowaniu — to kosmetyka, która nie wpływa na działanie. Oznaczenie magazynowe na kolbie: 18. W zestawie replika i magazynek. Dla gracza, który lubi szybkie wejścia i bliski dystans. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>Brak gumowej stopki (nakładki) na kolbie. Na kolbie widoczne ślady kleju po klejeniu gumowej stopki (nie wpływa na działanie repliki). Poza tym brak zgłoszonych usterek.</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>Brak gumowej stopki (nakładki) na kolbie. Na kolbie widoczne ślady kleju po klejeniu gumowej stopki (nie wpływa na działanie repliki). Poza tym brak zgłoszonych usterek.</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/03/01.jpg?v=2" alt=""><img loading="lazy" src="photos/03/02.jpg?v=2" alt=""><img loading="lazy" src="photos/03/03.jpg?v=2" alt=""><img loading="lazy" src="photos/03/04.jpg?v=2" alt=""></div>
   </div>
@@ -141,18 +143,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g4" aria-label="Pokaż zdjęcia: Replika ASG AK-74 (typ) – używana, nr JC006898">
     <img loading="lazy" src="photos/04/01.jpg?v=2" alt="Replika ASG AK-74 (typ) – używana, nr JC006898">
     <span class="num">№4</span>
-    <span class="more">+2</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Karabinki AK</span></div>
     <h3>Replika ASG AK-74 (typ) – używana, nr JC006898</h3>
     <div class="meta">nr JC006898 · ozn. 339</div>
-    <div class="price">390 zł</div>
-    <p class="desc">AK-74 z ponadczasową sylwetką i składaną kolbą — replika, którą rozpoznasz w każdej ciemnej sali. Klasyczny balans, prosta obsługa i magazynek, który zawsze jest pod ręką. Stan: używana, widoczne ślady użytkowania, bez zgłoszonych usterek. Numer na wsporniku kolby: JC006898; oznaczenie magazynowe: 339. W zestawie replika i magazynek. Dla tych, którzy chcą mieć AK w swojej kolekcji bez wydawania fortuny. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">429 zł</div>
+    <p class="desc">AK-74 z ponadczasową sylwetką i składaną kolbą — replika, którą rozpoznasz w każdej ciemnej sali. Klasyczny balans, prosta obsługa i magazynek, który zawsze jest pod ręką. Stan: używana, widoczne ślady użytkowania, bez zgłoszonych usterek. Numer na wsporniku kolby: JC006898; oznaczenie magazynowe: 339. W zestawie replika i magazynek. Dla tych, którzy chcą mieć AK w swojej kolekcji bez wydawania fortuny. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>Brak zgłoszonych usterek.</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>Brak zgłoszonych usterek.</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/04/01.jpg?v=2" alt=""><img loading="lazy" src="photos/04/02.jpg?v=2" alt=""><img loading="lazy" src="photos/04/03.jpg?v=2" alt=""><img loading="lazy" src="photos/04/04.jpg?v=2" alt=""></div>
   </div>
@@ -161,18 +161,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g5" aria-label="Pokaż zdjęcia: Replika ASG Golden Eagle MP5 SD – używana, nr 3">
     <img loading="lazy" src="photos/05/01.jpg?v=2" alt="Replika ASG Golden Eagle MP5 SD – używana, nr 3">
     <span class="num">№5</span>
-    <span class="more">+2</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Pistolet maszynowy MP5</span></div>
     <h3>Replika ASG Golden Eagle MP5 SD – używana, nr 3</h3>
     <div class="meta">nr 00065535 · ozn. 3</div>
-    <div class="price">420 zł</div>
-    <p class="desc">MP5 SD od Golden Eagle — tłumik, stała kolba i charakterystyczny wygląd, którego nie da się pomylić z niczym innym. Bateria wyprowadzona do przodu z kolby, więc zmieści się większy akumulator, a wymiana zajmuje chwilę. Replika używana, z normalnymi śladami gry; na kolbie widać ślady kleju po mocowaniu gumowej stopki — nie wpływają na działanie. Oznaczenie na kolbie: 3; naklejka w kolbie: 00065535. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">459 zł</div>
+    <p class="desc">MP5 SD od Golden Eagle — tłumik, stała kolba i charakterystyczny wygląd, którego nie da się pomylić z niczym innym. Bateria wyprowadzona do przodu z kolby, więc zmieści się większy akumulator, a wymiana zajmuje chwilę. Replika używana, z normalnymi śladami gry; na kolbie widać ślady kleju po mocowaniu gumowej stopki — nie wpływają na działanie. Oznaczenie na kolbie: 3; naklejka w kolbie: 00065535. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>Na kolbie widoczne ślady kleju po klejeniu gumowej stopki (nie wpływa na działanie repliki). Poza tym brak zgłoszonych usterek.</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>Na kolbie widoczne ślady kleju po klejeniu gumowej stopki (nie wpływa na działanie repliki). Poza tym brak zgłoszonych usterek.</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/05/01.jpg?v=2" alt=""><img loading="lazy" src="photos/05/02.jpg?v=2" alt=""><img loading="lazy" src="photos/05/03.jpg?v=2" alt=""><img loading="lazy" src="photos/05/04.jpg?v=2" alt=""></div>
   </div>
@@ -181,18 +179,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g6" aria-label="Pokaż zdjęcia: Replika ASG AK-74 (typ) – używana, nr JC006918">
     <img loading="lazy" src="photos/06/01.jpg?v=2" alt="Replika ASG AK-74 (typ) – używana, nr JC006918">
     <span class="num">№6</span>
-    <span class="more">+2</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Karabinki AK</span></div>
     <h3>Replika ASG AK-74 (typ) – używana, nr JC006918</h3>
     <div class="meta">nr JC006918 · ozn. 325</div>
-    <div class="price">390 zł</div>
-    <p class="desc">AK-74 ze składaną kolbą — ikona, która na polu bitwy broni się sama. Pewny chwyt, wyrazista sylwetka i ten charakterystyczny, surowy klimat. Replika używana, z normalnymi śladami gry, bez zgłoszonych usterek. Numer na wsporniku kolby: JC006918; oznaczenie magazynowe: 325. W zestawie replika i magazynek. Świetna propozycja dla gracza ceniącego klasykę i niezawodność. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">429 zł</div>
+    <p class="desc">AK-74 ze składaną kolbą — ikona, która na polu bitwy broni się sama. Pewny chwyt, wyrazista sylwetka i ten charakterystyczny, surowy klimat. Replika używana, z normalnymi śladami gry, bez zgłoszonych usterek. Numer na wsporniku kolby: JC006918; oznaczenie magazynowe: 325. W zestawie replika i magazynek. Świetna propozycja dla gracza ceniącego klasykę i niezawodność. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>Brak zgłoszonych usterek.</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>Brak zgłoszonych usterek.</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/06/01.jpg?v=2" alt=""><img loading="lazy" src="photos/06/02.jpg?v=2" alt=""><img loading="lazy" src="photos/06/03.jpg?v=2" alt=""><img loading="lazy" src="photos/06/04.jpg?v=2" alt=""></div>
   </div>
@@ -201,18 +197,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g7" aria-label="Pokaż zdjęcia: Replika ASG Specna Arms M4A1 – używana, nr F055829">
     <img loading="lazy" src="photos/07/01.jpg?v=2" alt="Replika ASG Specna Arms M4A1 – używana, nr F055829">
     <span class="num">№7</span>
-    <span class="more">+1</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Karabinki M4</span></div>
     <h3>Replika ASG Specna Arms M4A1 – używana, nr F055829</h3>
     <div class="meta">nr F055829, 00425201 · ozn. 331</div>
-    <div class="price">350 zł</div>
-    <p class="desc">M4A1 od Specna Arms z chwytem transportowym i kolbą teleskopową — wersja, która od razu przywodzi na myśl klasyczne konstrukcje znane z pola. Pewny chwyt, czytelne przyrządy i znajomy układ manipulatorów sprawiają, że po pierwszym magazynku wiesz dokładnie, co robisz. Stan: używana, widoczne ślady użytkowania, bez zgłoszonych usterek. Numer seryjny na korpusie: F055829; oznaczenie magazynowe: 331. W zestawie replika i magazynek. Dobre wejście w świat ASG albo wzmocnienie domowego arsenału. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">389 zł</div>
+    <p class="desc">M4A1 od Specna Arms z chwytem transportowym i kolbą teleskopową — wersja, która od razu przywodzi na myśl klasyczne konstrukcje znane z pola. Pewny chwyt, czytelne przyrządy i znajomy układ manipulatorów sprawiają, że po pierwszym magazynku wiesz dokładnie, co robisz. Stan: używana, widoczne ślady użytkowania, bez zgłoszonych usterek. Numer seryjny na korpusie: F055829; oznaczenie magazynowe: 331. W zestawie replika i magazynek. Dobre wejście w świat ASG albo wzmocnienie domowego arsenału. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>brak zgłoszonych usterek; widoczne ślady użytkowania</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>brak zgłoszonych usterek; widoczne ślady użytkowania</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/07/01.jpg?v=2" alt=""><img loading="lazy" src="photos/07/02.jpg?v=2" alt=""><img loading="lazy" src="photos/07/03.jpg?v=2" alt=""><img loading="lazy" src="photos/07/04.jpg?v=2" alt=""></div>
   </div>
@@ -221,18 +215,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g8" aria-label="Pokaż zdjęcia: Replika ASG Golden Eagle MP5 SD – używana, (pozycja 8)">
     <img loading="lazy" src="photos/08/01.jpg?v=2" alt="Replika ASG Golden Eagle MP5 SD – używana, (pozycja 8)">
     <span class="num">№8</span>
-    <span class="more">+2</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Pistolet maszynowy MP5</span></div>
     <h3>Replika ASG Golden Eagle MP5 SD – używana, (pozycja 8)</h3>
     <div class="meta"></div>
-    <div class="price">420 zł</div>
-    <p class="desc">MP5 SD od Golden Eagle — klasyk do dynamicznych gier w budynkach, z tłumikiem i stałą kolbą. Bateria wyprowadzona do przodu z kolby, co daje więcej miejsca na akumulator i wygodniejszą obsługę. Replika używana, z normalnymi śladami gry; na kolbie widoczne ślady kleju po mocowaniu gumowej stopki — taka sama kosmetyka jak w pozostałych egzemplarzach MP5 z tej partii, bez wpływu na działanie. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">459 zł</div>
+    <p class="desc">MP5 SD od Golden Eagle — klasyk do dynamicznych gier w budynkach, z tłumikiem i stałą kolbą. Bateria wyprowadzona do przodu z kolby, co daje więcej miejsca na akumulator i wygodniejszą obsługę. Replika używana, z normalnymi śladami gry; na kolbie widoczne ślady kleju po mocowaniu gumowej stopki — taka sama kosmetyka jak w pozostałych egzemplarzach MP5 z tej partii, bez wpływu na działanie. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>Na kolbie widoczne ślady kleju po klejeniu gumowej stopki (nie wpływa na działanie repliki). Takie same ślady kleju występują na pozostałych egzemplarzach MP5 z tej partii. Poza tym brak zgłoszonych usterek.</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>Na kolbie widoczne ślady kleju po klejeniu gumowej stopki (nie wpływa na działanie repliki). Takie same ślady kleju występują na pozostałych egzemplarzach MP5 z tej partii. Poza tym brak zgłoszonych usterek.</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/08/01.jpg?v=2" alt=""><img loading="lazy" src="photos/08/02.jpg?v=2" alt=""><img loading="lazy" src="photos/08/03.jpg?v=2" alt=""><img loading="lazy" src="photos/08/04.jpg?v=2" alt=""></div>
   </div>
@@ -247,12 +239,10 @@ footer a { color:#fff; }
     <div class="top"><span class="badge">Karabinki M4</span></div>
     <h3>Replika ASG Specna Arms M4A1 – używana, nr F055746</h3>
     <div class="meta">nr F055746, 00425478 · ozn. 330</div>
-    <div class="price">350 zł</div>
-    <p class="desc">Specna Arms M4A1 z chwytem transportowym i kolbą teleskopową — broń dla gracza, który ceni klasykę i przewidywalność. Wyważona, poręczna, z magazynkiem gotowym do gry od pierwszej chwili. Replika używana, z normalnymi śladami użytkowania, bez zgłoszonych usterek. Numer seryjny na korpusie: F055746; oznaczenie magazynowe: 330. W zestawie replika i magazynek. Jeśli szukasz sprawdzonej konstrukcji na start albo do rezerwy — jest na miejscu. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">389 zł</div>
+    <p class="desc">Specna Arms M4A1 z chwytem transportowym i kolbą teleskopową — broń dla gracza, który ceni klasykę i przewidywalność. Wyważona, poręczna, z magazynkiem gotowym do gry od pierwszej chwili. Replika używana, z normalnymi śladami użytkowania, bez zgłoszonych usterek. Numer seryjny na korpusie: F055746; oznaczenie magazynowe: 330. W zestawie replika i magazynek. Jeśli szukasz sprawdzonej konstrukcji na start albo do rezerwy — jest na miejscu. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>brak zgłoszonych usterek; widoczne ślady użytkowania</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>brak zgłoszonych usterek; widoczne ślady użytkowania</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/09/01.jpg?v=2" alt=""><img loading="lazy" src="photos/09/02.jpg?v=2" alt=""><img loading="lazy" src="photos/09/03.jpg?v=2" alt=""><img loading="lazy" src="photos/09/04.jpg?v=2" alt=""></div>
   </div>
@@ -261,18 +251,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g10" aria-label="Pokaż zdjęcia: Replika ASG Golden Eagle MP5 SD – używana, nr 5">
     <img loading="lazy" src="photos/10/01.jpg?v=2" alt="Replika ASG Golden Eagle MP5 SD – używana, nr 5">
     <span class="num">№10</span>
-    <span class="more">+2</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Pistolet maszynowy MP5</span></div>
     <h3>Replika ASG Golden Eagle MP5 SD – używana, nr 5</h3>
     <div class="meta">ozn. 5</div>
-    <div class="price">420 zł</div>
-    <p class="desc">MP5 SD od Golden Eagle — zwarty, szybki i rozpoznawalny. Tłumik, stała kolba i bateria wyprowadzona do przodu z kolby: większy akumulator i mniej kombinowania przed grą. Replika używana, z normalnymi śladami gry; na kolbie widać ślady kleju po mocowaniu gumowej stopki — nie wpływa to na działanie. Oznaczenie magazynowe na kolbie: 5. W zestawie replika i magazynek. Dobry wybór na CQB i scenariusze miejskie. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">459 zł</div>
+    <p class="desc">MP5 SD od Golden Eagle — zwarty, szybki i rozpoznawalny. Tłumik, stała kolba i bateria wyprowadzona do przodu z kolby: większy akumulator i mniej kombinowania przed grą. Replika używana, z normalnymi śladami gry; na kolbie widać ślady kleju po mocowaniu gumowej stopki — nie wpływa to na działanie. Oznaczenie magazynowe na kolbie: 5. W zestawie replika i magazynek. Dobry wybór na CQB i scenariusze miejskie. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>Na kolbie widoczne ślady kleju po klejeniu gumowej stopki (nie wpływa na działanie repliki). Poza tym brak zgłoszonych usterek.</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>Na kolbie widoczne ślady kleju po klejeniu gumowej stopki (nie wpływa na działanie repliki). Poza tym brak zgłoszonych usterek.</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/10/01.jpg?v=2" alt=""><img loading="lazy" src="photos/10/02.jpg?v=2" alt=""><img loading="lazy" src="photos/10/03.jpg?v=2" alt=""><img loading="lazy" src="photos/10/04.jpg?v=2" alt=""></div>
   </div>
@@ -281,18 +269,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g11" aria-label="Pokaż zdjęcia: Replika ASG AK-74 (typ) – używana, nr JC006914">
     <img loading="lazy" src="photos/11/01.jpg?v=2" alt="Replika ASG AK-74 (typ) – używana, nr JC006914">
     <span class="num">№11</span>
-    <span class="more">+1</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Karabinki AK</span></div>
     <h3>Replika ASG AK-74 (typ) – używana, nr JC006914</h3>
     <div class="meta">nr JC006914 · ozn. 329</div>
-    <div class="price">390 zł</div>
-    <p class="desc">AK-74 ze składaną kolbą — klasyk w najlepszym wydaniu: prosty, wytrzymały i gotowy do gry. W rękach leży pewnie, a obsługa nie wymaga tłumaczenia. Stan: używana, widoczne ślady użytkowania, bez zgłoszonych usterek. Numer na wsporniku kolby: JC006914; oznaczenie magazynowe: 329. W zestawie replika i magazynek. Dobry wybór do lasu i na poligon. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">429 zł</div>
+    <p class="desc">AK-74 ze składaną kolbą — klasyk w najlepszym wydaniu: prosty, wytrzymały i gotowy do gry. W rękach leży pewnie, a obsługa nie wymaga tłumaczenia. Stan: używana, widoczne ślady użytkowania, bez zgłoszonych usterek. Numer na wsporniku kolby: JC006914; oznaczenie magazynowe: 329. W zestawie replika i magazynek. Dobry wybór do lasu i na poligon. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>Brak zgłoszonych usterek.</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>Brak zgłoszonych usterek.</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/11/01.jpg?v=2" alt=""><img loading="lazy" src="photos/11/02.jpg?v=2" alt=""><img loading="lazy" src="photos/11/03.jpg?v=2" alt=""><img loading="lazy" src="photos/11/04.jpg?v=2" alt=""></div>
   </div>
@@ -301,18 +287,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g12" aria-label="Pokaż zdjęcia: Replika ASG AK-74 (typ) – używana, ozn. mag. 316">
     <img loading="lazy" src="photos/12/01.jpg?v=2" alt="Replika ASG AK-74 (typ) – używana, ozn. mag. 316">
     <span class="num">№12</span>
-    <span class="more">+1</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Karabinki AK</span></div>
     <h3>Replika ASG AK-74 (typ) – używana, ozn. mag. 316</h3>
     <div class="meta">ozn. 316</div>
-    <div class="price">390 zł</div>
-    <p class="desc">AK-74 od Specna Arms (marka potwierdzona hologramem na korpusie) ze składaną kolbą — wyrazisty klasyk z solidną bazą pod przyszłe modyfikacje. Prosta obsługa, znajomy układ manipulatorów i wygodny magazynek. Replika używana, z normalnymi śladami gry, bez zgłoszonych usterek. Oznaczenie magazynowe: 316. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">429 zł</div>
+    <p class="desc">AK-74 od Specna Arms (marka potwierdzona hologramem na korpusie) ze składaną kolbą — wyrazisty klasyk z solidną bazą pod przyszłe modyfikacje. Prosta obsługa, znajomy układ manipulatorów i wygodny magazynek. Replika używana, z normalnymi śladami gry, bez zgłoszonych usterek. Oznaczenie magazynowe: 316. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>Brak zgłoszonych usterek.</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>Brak zgłoszonych usterek.</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/12/01.jpg?v=2" alt=""><img loading="lazy" src="photos/12/02.jpg?v=2" alt=""><img loading="lazy" src="photos/12/03.jpg?v=2" alt=""><img loading="lazy" src="photos/12/04.jpg?v=2" alt=""></div>
   </div>
@@ -321,18 +305,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g13" aria-label="Pokaż zdjęcia: Replika ASG Golden Eagle MP5 SD – używana, nr 6">
     <img loading="lazy" src="photos/13/01.jpg?v=2" alt="Replika ASG Golden Eagle MP5 SD – używana, nr 6">
     <span class="num">№13</span>
-    <span class="more">+1</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Pistolet maszynowy MP5</span></div>
     <h3>Replika ASG Golden Eagle MP5 SD – używana, nr 6</h3>
     <div class="meta">ozn. 6</div>
-    <div class="price">420 zł</div>
-    <p class="desc">MP5 SD od Golden Eagle — ten charakterystyczny profil z tłumikiem, który w ciasnym korytarzu robi różnicę. Stała kolba, bateria wyprowadzona do przodu (miejsce na większy akumulator) i wygodna obsługa. Replika używana, z normalnymi śladami gry; na kolbie widoczne ślady kleju po mocowaniu gumowej stopki — bez wpływu na działanie. Oznaczenie magazynowe na kolbie: 6. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">459 zł</div>
+    <p class="desc">MP5 SD od Golden Eagle — ten charakterystyczny profil z tłumikiem, który w ciasnym korytarzu robi różnicę. Stała kolba, bateria wyprowadzona do przodu (miejsce na większy akumulator) i wygodna obsługa. Replika używana, z normalnymi śladami gry; na kolbie widoczne ślady kleju po mocowaniu gumowej stopki — bez wpływu na działanie. Oznaczenie magazynowe na kolbie: 6. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>Na kolbie widoczne ślady kleju po klejeniu gumowej stopki (nie wpływa na działanie repliki). Poza tym brak zgłoszonych usterek.</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>Na kolbie widoczne ślady kleju po klejeniu gumowej stopki (nie wpływa na działanie repliki). Poza tym brak zgłoszonych usterek.</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/13/01.jpg?v=2" alt=""><img loading="lazy" src="photos/13/02.jpg?v=2" alt=""><img loading="lazy" src="photos/13/03.jpg?v=2" alt=""><img loading="lazy" src="photos/13/04.jpg?v=2" alt=""></div>
   </div>
@@ -341,18 +323,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g14" aria-label="Pokaż zdjęcia: Replika ASG AK-74 (typ) – używana, nr JC006985">
     <img loading="lazy" src="photos/14/01.jpg?v=2" alt="Replika ASG AK-74 (typ) – używana, nr JC006985">
     <span class="num">№14</span>
-    <span class="more">+5</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Karabinki AK</span><span class="badge b-warn">uwaga: defekt</span></div>
     <h3>Replika ASG AK-74 (typ) – używana, nr JC006985</h3>
     <div class="meta">nr JC006985 · ozn. 383</div>
-    <div class="price">360 zł</div>
-    <p class="desc">AK-74 ze składaną kolbą — klasyka, która wciąż wygrywa w lesie i w mieście. Replika w pełni sprawna. Na zdjęciach widać wysunięte/odczepione mocowanie (haczyk) kolby — usterka nie wpływa na działanie i jest do ogarnięcia dla majsterkowicza. Numer na wsporniku kolby: JC006985; oznaczenie magazynowe: 383. W zestawie replika i magazynek. Okazja dla kogoś, kto lubi AK i nie boi się małej roboty. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">399 zł</div>
+    <p class="desc">AK-74 ze składaną kolbą — klasyka, która wciąż wygrywa w lesie i w mieście. Replika w pełni sprawna. Na zdjęciach widać wysunięte/odczepione mocowanie (haczyk) kolby — usterka nie wpływa na działanie i jest do ogarnięcia dla majsterkowicza. Numer na wsporniku kolby: JC006985; oznaczenie magazynowe: 383. W zestawie replika i magazynek. Okazja dla kogoś, kto lubi AK i nie boi się małej roboty. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczna usterka mocowania kolby (replika sprawna), widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>wysunięte/odczepione mocowanie (haczyk) kolby — widoczne na zdjęciach; replika w pełni sprawna, usterka nie wpływa na działanie</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczna usterka mocowania kolby (replika sprawna), widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>wysunięte/odczepione mocowanie (haczyk) kolby — widoczne na zdjęciach; replika w pełni sprawna, usterka nie wpływa na działanie</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/14/01.jpg?v=2" alt=""><img loading="lazy" src="photos/14/02.jpg?v=2" alt=""><img loading="lazy" src="photos/14/03.jpg?v=2" alt=""><img loading="lazy" src="photos/14/04.jpg?v=2" alt=""></div>
   </div>
@@ -361,18 +341,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g15" aria-label="Pokaż zdjęcia: Replika ASG Specna Arms M4A1 – używana, nr F055830">
     <img loading="lazy" src="photos/15/01.jpg?v=2" alt="Replika ASG Specna Arms M4A1 – używana, nr F055830">
     <span class="num">№15</span>
-    <span class="more">+2</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Karabinki M4</span></div>
     <h3>Replika ASG Specna Arms M4A1 – używana, nr F055830</h3>
     <div class="meta">nr F055830, 00425200 · ozn. 333</div>
-    <div class="price">350 zł</div>
-    <p class="desc">M4A1 Specna Arms z chwytem transportowym i kolbą teleskopową — jedna z tych replik, które po prostu działają i nie potrzebują wielkiego wstępu. Wygodna kolba, czytelne przyrządy i klasyczny magazynek to zestaw, który sprawdza się w każdej grze. Stan: używana, widoczne ślady użytkowania, bez zgłoszonych usterek. Numer seryjny na korpusie: F055830; oznaczenie magazynowe: 333. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">389 zł</div>
+    <p class="desc">M4A1 Specna Arms z chwytem transportowym i kolbą teleskopową — jedna z tych replik, które po prostu działają i nie potrzebują wielkiego wstępu. Wygodna kolba, czytelne przyrządy i klasyczny magazynek to zestaw, który sprawdza się w każdej grze. Stan: używana, widoczne ślady użytkowania, bez zgłoszonych usterek. Numer seryjny na korpusie: F055830; oznaczenie magazynowe: 333. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>brak zgłoszonych usterek; widoczne ślady użytkowania</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>brak zgłoszonych usterek; widoczne ślady użytkowania</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/15/01.jpg?v=2" alt=""><img loading="lazy" src="photos/15/02.jpg?v=2" alt=""><img loading="lazy" src="photos/15/03.jpg?v=2" alt=""><img loading="lazy" src="photos/15/04.jpg?v=2" alt=""></div>
   </div>
@@ -381,18 +359,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g16" aria-label="Pokaż zdjęcia: Replika ASG AK-74 (typ) – używana, nr JC006962">
     <img loading="lazy" src="photos/16/01.jpg?v=2" alt="Replika ASG AK-74 (typ) – używana, nr JC006962">
     <span class="num">№16</span>
-    <span class="more">+2</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Karabinki AK</span></div>
     <h3>Replika ASG AK-74 (typ) – używana, nr JC006962</h3>
     <div class="meta">nr JC006962 · ozn. 336</div>
-    <div class="price">390 zł</div>
-    <p class="desc">AK-74 ze składaną kolbą — broń o surowym charakterze, która nie potrzebuje wiele, żeby robić wrażenie. Lekka, poręczna, z klasycznym magazynkiem. Replika używana, z widocznymi śladami gry, bez zgłoszonych usterek. Numer na wsporniku kolby: JC006962; oznaczenie magazynowe: 336. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">429 zł</div>
+    <p class="desc">AK-74 ze składaną kolbą — broń o surowym charakterze, która nie potrzebuje wiele, żeby robić wrażenie. Lekka, poręczna, z klasycznym magazynkiem. Replika używana, z widocznymi śladami gry, bez zgłoszonych usterek. Numer na wsporniku kolby: JC006962; oznaczenie magazynowe: 336. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>Brak zgłoszonych usterek.</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>Brak zgłoszonych usterek.</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/16/01.jpg?v=2" alt=""><img loading="lazy" src="photos/16/02.jpg?v=2" alt=""><img loading="lazy" src="photos/16/03.jpg?v=2" alt=""><img loading="lazy" src="photos/16/04.jpg?v=2" alt=""></div>
   </div>
@@ -401,18 +377,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g17" aria-label="Pokaż zdjęcia: Replika ASG AK-74 (typ) – używana, nr JC006964">
     <img loading="lazy" src="photos/17/01.jpg?v=2" alt="Replika ASG AK-74 (typ) – używana, nr JC006964">
     <span class="num">№17</span>
-    <span class="more">+1</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Karabinki AK</span></div>
     <h3>Replika ASG AK-74 (typ) – używana, nr JC006964</h3>
     <div class="meta">nr JC006964 · ozn. 324</div>
-    <div class="price">390 zł</div>
-    <p class="desc">AK-74 ze składaną kolbą — jeden z tych klasyków, po które sięga się po latach bez wahania. Prosta obsługa, pewny chwyt i rozpoznawalna sylwetka. Stan: używana, widoczne ślady użytkowania, bez zgłoszonych usterek. Numer na wsporniku kolby: JC006964; oznaczenie magazynowe: 324. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">429 zł</div>
+    <p class="desc">AK-74 ze składaną kolbą — jeden z tych klasyków, po które sięga się po latach bez wahania. Prosta obsługa, pewny chwyt i rozpoznawalna sylwetka. Stan: używana, widoczne ślady użytkowania, bez zgłoszonych usterek. Numer na wsporniku kolby: JC006964; oznaczenie magazynowe: 324. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>Brak zgłoszonych usterek.</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>Brak zgłoszonych usterek.</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/17/01.jpg?v=2" alt=""><img loading="lazy" src="photos/17/02.jpg?v=2" alt=""><img loading="lazy" src="photos/17/03.jpg?v=2" alt=""><img loading="lazy" src="photos/17/04.jpg?v=2" alt=""></div>
   </div>
@@ -427,12 +401,10 @@ footer a { color:#fff; }
     <div class="top"><span class="badge">Karabinki AK</span></div>
     <h3>Replika ASG AK-74 (typ) – używana, nr JC006961</h3>
     <div class="meta">nr JC006961 · ozn. 318</div>
-    <div class="price">390 zł</div>
-    <p class="desc">AK-74 ze składaną kolbą — klasyk dla gracza, który ceni charakter i niezawodność. W lesie i w budynkach trzyma się pewnie, a obsługa jest tak prosta, jak lubimy. Replika używana, z normalnymi śladami gry, bez zgłoszonych usterek. Numer na wsporniku kolby: JC006961; oznaczenie magazynowe: 318. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">429 zł</div>
+    <p class="desc">AK-74 ze składaną kolbą — klasyk dla gracza, który ceni charakter i niezawodność. W lesie i w budynkach trzyma się pewnie, a obsługa jest tak prosta, jak lubimy. Replika używana, z normalnymi śladami gry, bez zgłoszonych usterek. Numer na wsporniku kolby: JC006961; oznaczenie magazynowe: 318. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>Brak zgłoszonych usterek.</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>Brak zgłoszonych usterek.</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/18/01.jpg?v=2" alt=""><img loading="lazy" src="photos/18/02.jpg?v=2" alt=""><img loading="lazy" src="photos/18/03.jpg?v=2" alt=""><img loading="lazy" src="photos/18/04.jpg?v=2" alt=""></div>
   </div>
@@ -441,18 +413,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g19" aria-label="Pokaż zdjęcia: Replika ASG AK-74 (typ) – używana, ozn. mag. 334">
     <img loading="lazy" src="photos/19/01.jpg?v=2" alt="Replika ASG AK-74 (typ) – używana, ozn. mag. 334">
     <span class="num">№19</span>
-    <span class="more">+1</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Karabinki AK</span></div>
     <h3>Replika ASG AK-74 (typ) – używana, ozn. mag. 334</h3>
     <div class="meta">ozn. 334</div>
-    <div class="price">390 zł</div>
-    <p class="desc">AK-74 w kamuflażu — replika z charakterem, która na polu nie ginie w tłumie. Na korpusie oznaczenie MADE IN CHINA; marka nieokreślona. Replika sprawna i działająca, używana, z widocznymi śladami gry. Oznaczenie magazynowe: 334. W zestawie replika i magazynek. Dla gracza szukającego czegoś więcej niż standardowy czarny karabin. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">429 zł</div>
+    <p class="desc">AK-74 w kamuflażu — replika z charakterem, która na polu nie ginie w tłumie. Na korpusie oznaczenie MADE IN CHINA; marka nieokreślona. Replika sprawna i działająca, używana, z widocznymi śladami gry. Oznaczenie magazynowe: 334. W zestawie replika i magazynek. Dla gracza szukającego czegoś więcej niż standardowy czarny karabin. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>brak zgłoszonych usterek — replika sprawna i działająca; widoczne ślady użytkowania</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>brak zgłoszonych usterek — replika sprawna i działająca; widoczne ślady użytkowania</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/19/01.jpg?v=2" alt=""><img loading="lazy" src="photos/19/02.jpg?v=2" alt=""><img loading="lazy" src="photos/19/03.jpg?v=2" alt=""><img loading="lazy" src="photos/19/04.jpg?v=2" alt=""></div>
   </div>
@@ -461,38 +431,34 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g20" aria-label="Pokaż zdjęcia: Replika ASG AK-74 (typ) – używana, nr JC006963">
     <img loading="lazy" src="photos/20/01.jpg?v=2" alt="Replika ASG AK-74 (typ) – używana, nr JC006963">
     <span class="num">№20</span>
-    <span class="more">+2</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Karabinki AK</span></div>
     <h3>Replika ASG AK-74 (typ) – używana, nr JC006963</h3>
     <div class="meta">nr JC006963 · ozn. 346</div>
-    <div class="price">390 zł</div>
-    <p class="desc">AK-74 ze składaną kolbą — ponadczasowa konstrukcja, która sprawdza się w każdej roli: w natarciu, w obronie i w lesie. Przemyślana, prosta, pewna w ręku. Stan: używana, widoczne ślady użytkowania, bez zgłoszonych usterek. Numer na wsporniku kolby: JC006963; oznaczenie magazynowe: 346. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">429 zł</div>
+    <p class="desc">AK-74 ze składaną kolbą — ponadczasowa konstrukcja, która sprawdza się w każdej roli: w natarciu, w obronie i w lesie. Przemyślana, prosta, pewna w ręku. Stan: używana, widoczne ślady użytkowania, bez zgłoszonych usterek. Numer na wsporniku kolby: JC006963; oznaczenie magazynowe: 346. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>Brak zgłoszonych usterek.</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>Brak zgłoszonych usterek.</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/20/01.jpg?v=2" alt=""><img loading="lazy" src="photos/20/02.jpg?v=2" alt=""><img loading="lazy" src="photos/20/03.jpg?v=2" alt=""><img loading="lazy" src="photos/20/04.jpg?v=2" alt=""></div>
   </div>
 </article>
-<article class="card" data-cat="ak" data-bn="21">
+<article class="card sold" data-cat="ak" data-bn="21">
   <button class="cover" type="button" data-g="g21" aria-label="Pokaż zdjęcia: Replika ASG AK-74 (typ) w kamuflażu – uszkodzona (nie działa)">
     <img loading="lazy" src="photos/21/01.jpg?v=2" alt="Replika ASG AK-74 (typ) w kamuflażu – uszkodzona (nie działa)">
     <span class="num">№21</span>
-    <span class="more">+1</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
-    <div class="top"><span class="badge">Karabinki AK</span><span class="badge b-warn">uwaga: defekt</span></div>
+    <div class="top"><span class="badge b-sold">SPRZEDANE</span><span class="badge">Karabinki AK</span><span class="badge b-warn">uwaga: defekt</span></div>
     <h3>Replika ASG AK-74 (typ) w kamuflażu – uszkodzona (nie działa)</h3>
     <div class="meta"></div>
-    <div class="price">190 zł</div>
-    <p class="desc">AK-74 w kamuflażu na czarną godzinę — sprzedajemy jako uszkodzoną, ale jest tu potencjał. Po podłączeniu akumulatora replika włącza się i reaguje: najpewniej doszło do zablokowania/zacięcia silnika, więc wymaga regulacji i sprawdzenia. Dla wprawnego majsterkowicza to okazja, żeby za niewielkie pieniądze mieć fajnie wyglądający egzemplarz do projektu. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price"><s>190 zł</s> <span class="sold-note">SPRZEDANE</span></div>
+    <p class="desc">AK-74 w kamuflażu na czarną godzinę — sprzedajemy jako uszkodzoną, ale jest tu potencjał. Po podłączeniu akumulatora replika włącza się i reaguje: najpewniej doszło do zablokowania/zacięcia silnika, więc wymaga regulacji i sprawdzenia. Dla wprawnego majsterkowicza to okazja, żeby za niewielkie pieniądze mieć fajnie wyglądający egzemplarz do projektu. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, uszkodzona (nie działa), widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>nie działa — sprzedawana jako uszkodzona; po podłączeniu akumulatora włącza się i reaguje; prawdopodobnie zablokowany/zacięty silnik — wymaga regulacji i sprawdzenia</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, uszkodzona (nie działa), widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>nie działa — sprzedawana jako uszkodzona; po podłączeniu akumulatora włącza się i reaguje; prawdopodobnie zablokowany/zacięty silnik — wymaga regulacji i sprawdzenia</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/21/01.jpg?v=2" alt=""><img loading="lazy" src="photos/21/02.jpg?v=2" alt=""><img loading="lazy" src="photos/21/03.jpg?v=2" alt=""><img loading="lazy" src="photos/21/04.jpg?v=2" alt=""></div>
   </div>
@@ -501,18 +467,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g22" aria-label="Pokaż zdjęcia: Replika ASG Specna Arms M4A1 – używana, nr C069008">
     <img loading="lazy" src="photos/22/01.jpg?v=2" alt="Replika ASG Specna Arms M4A1 – używana, nr C069008">
     <span class="num">№22</span>
-    <span class="more">+2</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Karabinki M4</span><span class="badge b-warn">uwaga: defekt</span></div>
     <h3>Replika ASG Specna Arms M4A1 – używana, nr C069008</h3>
     <div class="meta">nr C069008, 00426250 · ozn. B14</div>
-    <div class="price">390 zł</div>
-    <p class="desc">Specna Arms M4A1 z szyną RIS, chwytem przednim i składanym przyrządem celowniczym — gotowa zarówno na ciasne budynki, jak i leśne ścieżki. Szyna pomieści latarkę lub optykę, a chwyt przedni daje pewne prowadzenie przy szybkim ogniu. Replika używana, z widocznymi śladami gry; na kolbie brakuje gumowej stopki (nakładki) — nie wpływa to na działanie. Numer seryjny na korpusie: C069008; oznaczenie na korpusie: B14. W zestawie replika, magazynek i chwyt przedni. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">429 zł</div>
+    <p class="desc">Specna Arms M4A1 z szyną RIS, chwytem przednim i składanym przyrządem celowniczym — gotowa zarówno na ciasne budynki, jak i leśne ścieżki. Szyna pomieści latarkę lub optykę, a chwyt przedni daje pewne prowadzenie przy szybkim ogniu. Replika używana, z widocznymi śladami gry; na kolbie brakuje gumowej stopki (nakładki) — nie wpływa to na działanie. Numer seryjny na korpusie: C069008; oznaczenie na korpusie: B14. W zestawie replika, magazynek i chwyt przedni. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>brak gumowej stopki (nakładki) na kolbie — widoczne na zdjęciach; poza tym brak zgłoszonych usterek</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek, chwyt przedni</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>brak gumowej stopki (nakładki) na kolbie — widoczne na zdjęciach; poza tym brak zgłoszonych usterek</dd><dt>W zestawie</dt><dd>replika, magazynek, chwyt przedni</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/22/01.jpg?v=2" alt=""><img loading="lazy" src="photos/22/02.jpg?v=2" alt=""><img loading="lazy" src="photos/22/03.jpg?v=2" alt=""><img loading="lazy" src="photos/22/04.jpg?v=2" alt=""></div>
   </div>
@@ -527,12 +491,10 @@ footer a { color:#fff; }
     <div class="top"><span class="badge">Karabinki M4</span></div>
     <h3>Replika ASG Specna Arms M4A1 – używana, nr F039408</h3>
     <div class="meta">nr F039408, 00380884 · ozn. 321</div>
-    <div class="price">350 zł</div>
-    <p class="desc">Specna Arms M4A1 w taktycznej odsłonie: szyna RIS, chwyt przedni, latarka i pas taktyczny — zestaw, który od razu robi robotę na poligonie. Ciężar w rękach czuć tak, jak lubią gracze: pewnie i stabilnie. Replika używana, z widocznymi śladami gry, bez zgłoszonych usterek. Numer seryjny na korpusie: F039408; oznaczenie magazynowe: 321. W zestawie replika, magazynek, chwyt przedni, latarka i pas taktyczny — gotowy pakiet na nocne i dzienne gry. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">389 zł</div>
+    <p class="desc">Specna Arms M4A1 w taktycznej odsłonie: szyna RIS, chwyt przedni, latarka i pas taktyczny — zestaw, który od razu robi robotę na poligonie. Ciężar w rękach czuć tak, jak lubią gracze: pewnie i stabilnie. Replika używana, z widocznymi śladami gry, bez zgłoszonych usterek. Numer seryjny na korpusie: F039408; oznaczenie magazynowe: 321. W zestawie replika, magazynek, chwyt przedni, latarka i pas taktyczny — gotowy pakiet na nocne i dzienne gry. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>brak zgłoszonych usterek; widoczne ślady użytkowania</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek, chwyt przedni, latarka, pas taktyczny</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>brak zgłoszonych usterek; widoczne ślady użytkowania</dd><dt>W zestawie</dt><dd>replika, magazynek, chwyt przedni, latarka, pas taktyczny</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/23/01.jpg?v=2" alt=""><img loading="lazy" src="photos/23/02.jpg?v=2" alt=""><img loading="lazy" src="photos/23/03.jpg?v=2" alt=""><img loading="lazy" src="photos/23/04.jpg?v=2" alt=""></div>
   </div>
@@ -541,18 +503,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g24" aria-label="Pokaż zdjęcia: Wiatrówka sprężynowa AirTact (Hatsan) – używana">
     <img loading="lazy" src="photos/24/01.jpg?v=2" alt="Wiatrówka sprężynowa AirTact (Hatsan) – używana">
     <span class="num">№24</span>
-    
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Wiatrówka</span></div>
     <h3>Wiatrówka sprężynowa AirTact (Hatsan) – używana</h3>
     <div class="meta"></div>
-    <div class="price">230 zł</div>
-    <p class="desc">Wiatrówka sprężynowa AirTact — klasyka do rekreacyjnego strzelania w ogrodzie lub na działce. Na korpusie oznaczenie AirTact i wyłącznego dystrybutora sharg.pl; model nieoznaczony na zdjęciach. Stan: używana, widoczne ślady użytkowania, bez zgłoszonych usterek. W zestawie wiatrówka. Sprzedaż wyłącznie osobom pełnoletnim (18+). Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">269 zł</div>
+    <p class="desc">Wiatrówka sprężynowa AirTact — klasyka do rekreacyjnego strzelania w ogrodzie lub na działce. Na korpusie oznaczenie AirTact i wyłącznego dystrybutora sharg.pl; model nieoznaczony na zdjęciach. Stan: używana, widoczne ślady użytkowania, bez zgłoszonych usterek. W zestawie wiatrówka. Sprzedaż wyłącznie osobom pełnoletnim (18+). Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>brak zgłoszonych usterek; widoczne ślady użytkowania</dd>
-      <dt>W zestawie</dt><dd>wiatrówka</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>brak zgłoszonych usterek; widoczne ślady użytkowania</dd><dt>W zestawie</dt><dd>wiatrówka</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/24/01.jpg?v=2" alt=""><img loading="lazy" src="photos/24/02.jpg?v=2" alt=""><img loading="lazy" src="photos/24/03.jpg?v=2" alt=""><img loading="lazy" src="photos/24/04.jpg?v=2" alt=""></div>
   </div>
@@ -561,18 +521,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g25" aria-label="Pokaż zdjęcia: Replika ASG AK-74 – bez przyrządu celowniczego, nr JC006896">
     <img loading="lazy" src="photos/25/01.jpg?v=2" alt="Replika ASG AK-74 – bez przyrządu celowniczego, nr JC006896">
     <span class="num">№25</span>
-    <span class="more">+2</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Karabinki AK</span><span class="badge b-warn">uwaga: defekt</span></div>
     <h3>Replika ASG AK-74 – bez przyrządu celowniczego, nr JC006896</h3>
     <div class="meta">nr JC006896</div>
-    <div class="price">270 zł</div>
-    <p class="desc">AK-74, która w pełni sprawna trafiła do nas jako sprzęt do sprzedaży z uszkodzeniem: brakuje przyrządu celowniczego (zgubiony), a na korpusie widać ślady kleju. Reszta działa bez zarzutu. Jeśli i tak planujesz własny montaż optyki albo masz zapasowe przyrządy — to świetna okazja, żeby zgarnąć czerwoną cenę na sprawną replikę. Numer na wsporniku kolby: JC006896. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">309 zł</div>
+    <p class="desc">AK-74, która w pełni sprawna trafiła do nas jako sprzęt do sprzedaży z uszkodzeniem: brakuje przyrządu celowniczego (zgubiony), a na korpusie widać ślady kleju. Reszta działa bez zarzutu. Jeśli i tak planujesz własny montaż optyki albo masz zapasowe przyrządy — to świetna okazja, żeby zgarnąć czerwoną cenę na sprawną replikę. Numer na wsporniku kolby: JC006896. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, sprawna, sprzedawana jako uszkodzona (brak przyrządu celowniczego), widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>brak przyrządu celowniczego (zgubiony — widoczny na zdjęciach); ślady kleju na korpusie; replika w pełni sprawna — sprzedawana jako uszkodzona wyłącznie z powodu braku przyrządu celowniczego</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, sprawna, sprzedawana jako uszkodzona (brak przyrządu celowniczego), widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>brak przyrządu celowniczego (zgubiony — widoczny na zdjęciach); ślady kleju na korpusie; replika w pełni sprawna — sprzedawana jako uszkodzona wyłącznie z powodu braku przyrządu celowniczego</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/25/01.jpg?v=2" alt=""><img loading="lazy" src="photos/25/02.jpg?v=2" alt=""><img loading="lazy" src="photos/25/03.jpg?v=2" alt=""><img loading="lazy" src="photos/25/04.jpg?v=2" alt=""></div>
   </div>
@@ -581,18 +539,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g26" aria-label="Pokaż zdjęcia: Replika ASG Golden Eagle MP5 SD – używana, nr 19">
     <img loading="lazy" src="photos/26/01.jpg?v=2" alt="Replika ASG Golden Eagle MP5 SD – używana, nr 19">
     <span class="num">№26</span>
-    <span class="more">+5</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Pistolet maszynowy MP5</span><span class="badge b-warn">uwaga: defekt</span></div>
     <h3>Replika ASG Golden Eagle MP5 SD – używana, nr 19</h3>
     <div class="meta">nr 00065535 · ozn. 19</div>
-    <div class="price">410 zł</div>
-    <p class="desc">MP5 SD od Golden Eagle — tłumik, stała kolba i bateria wyprowadzona do przodu z kolby, czyli więcej miejsca na akumulator i wygodniejsza obsługa. Replika używana, z normalnymi śladami gry; na kolbie brakuje gumowej stopki, widać też ślady kleju po jej mocowaniu — kosmetyka bez wpływu na działanie. Oznaczenie magazynowe na kolbie: 19; naklejka w kolbie: 00065535. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">449 zł</div>
+    <p class="desc">MP5 SD od Golden Eagle — tłumik, stała kolba i bateria wyprowadzona do przodu z kolby, czyli więcej miejsca na akumulator i wygodniejsza obsługa. Replika używana, z normalnymi śladami gry; na kolbie brakuje gumowej stopki, widać też ślady kleju po jej mocowaniu — kosmetyka bez wpływu na działanie. Oznaczenie magazynowe na kolbie: 19; naklejka w kolbie: 00065535. W zestawie replika i magazynek. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>Brak gumowej stopki (nakładki) na kolbie. Na kolbie widoczne ślady kleju po klejeniu gumowej stopki (nie wpływa na działanie repliki). Poza tym brak zgłoszonych usterek.</dd>
-      <dt>W zestawie</dt><dd>replika, magazynek</dd>
+      <dt>Stan</dt><dd>używana, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>Brak gumowej stopki (nakładki) na kolbie. Na kolbie widoczne ślady kleju po klejeniu gumowej stopki (nie wpływa na działanie repliki). Poza tym brak zgłoszonych usterek.</dd><dt>W zestawie</dt><dd>replika, magazynek</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/26/01.jpg?v=2" alt=""><img loading="lazy" src="photos/26/02.jpg?v=2" alt=""><img loading="lazy" src="photos/26/03.jpg?v=2" alt=""><img loading="lazy" src="photos/26/04.jpg?v=2" alt=""></div>
   </div>
@@ -601,18 +557,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g27" aria-label="Pokaż zdjęcia: Akumulatory NiMH 9,6V 1600 mAh GFC Energy GF-BAT-05 do AK – zestaw">
     <img loading="lazy" src="photos/27/01.jpg?v=2" alt="Akumulatory NiMH 9,6V 1600 mAh GFC Energy GF-BAT-05 do AK – zestaw">
     <span class="num">№27</span>
-    
+    <span class="more">+1</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Akumulatory</span></div>
     <h3>Akumulatory NiMH 9,6V 1600 mAh GFC Energy GF-BAT-05 do AK – zestaw</h3>
     <div class="meta"></div>
-    <div class="price">35 zł/szt × 13 = 455 zł</div>
-    <p class="desc">Zestaw akumulatorów NiMH 9,6 V 1600 mAh GFC Energy (GF-BAT-05) do replik typu AK — te ołówkowe pakiety, które mieszczą się w kolbie i zawsze warto mieć kilka pod ręką. Gdy jeden się rozładuje w środku rundy, sięgasz po następny i grasz dalej. Komplet: 13 szt. (zgodnie z fakturą zakupu). Stan: używane, widoczne ślady użytkowania; bez testu. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">479 zł</div>
+    <p class="desc">Zestaw akumulatorów NiMH 9,6 V 1600 mAh GFC Energy (GF-BAT-05) do replik typu AK — te ołówkowe pakiety, które mieszczą się w kolbie i zawsze warto mieć kilka pod ręką. Gdy jeden się rozładuje w środku rundy, sięgasz po następny i grasz dalej. Komplet: 13 szt. (zgodnie z fakturą zakupu). Stan: używane, widoczne ślady użytkowania; bez testu. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>widoczne ślady użytkowania; stan nie był testowany</dd>
-      <dt>W zestawie</dt><dd>akumulatory NiMH 9,6V 1600 mAh typu stick (zestaw wg zdjęć)</dd>
+      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>widoczne ślady użytkowania; stan nie był testowany</dd><dt>W zestawie</dt><dd>akumulatory NiMH 9,6V 1600 mAh typu stick (zestaw wg zdjęć)</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/27/01.jpg?v=2" alt=""><img loading="lazy" src="photos/27/02.jpg?v=2" alt=""></div>
   </div>
@@ -621,18 +575,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g28" aria-label="Pokaż zdjęcia: Akumulatory NiMH 9,6V 1600 mAh GFC Energy GF-BAT-04 (6 szt.)">
     <img loading="lazy" src="photos/28/01.jpg?v=2" alt="Akumulatory NiMH 9,6V 1600 mAh GFC Energy GF-BAT-04 (6 szt.)">
     <span class="num">№28</span>
-    
+    <span class="more">+1</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Akumulatory</span></div>
     <h3>Akumulatory NiMH 9,6V 1600 mAh GFC Energy GF-BAT-04 (6 szt.)</h3>
     <div class="meta"></div>
-    <div class="price">35 zł/szt × 6 = 210 zł</div>
-    <p class="desc">Akumulatory NiMH 9,6 V 1600 mAh GFC Energy (GF-BAT-04) — 6 szt. do replik MP5. Zapas, który pozwala grać cały dzień bez oglądania się na ładowarkę; część sztuk ma oznaczenia magazynowe (np. 121, 122, 123). Stan: używane, widoczne ślady użytkowania; bez testu. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">239 zł</div>
+    <p class="desc">Akumulatory NiMH 9,6 V 1600 mAh GFC Energy (GF-BAT-04) — 6 szt. do replik MP5. Zapas, który pozwala grać cały dzień bez oglądania się na ładowarkę; część sztuk ma oznaczenia magazynowe (np. 121, 122, 123). Stan: używane, widoczne ślady użytkowania; bez testu. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>widoczne ślady użytkowania; stan nie był testowany</dd>
-      <dt>W zestawie</dt><dd>6 szt. akumulatorów NiMH 9,6V 1600 mAh GFC Energy GF-BAT-04</dd>
+      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>widoczne ślady użytkowania; stan nie był testowany</dd><dt>W zestawie</dt><dd>6 szt. akumulatorów NiMH 9,6V 1600 mAh GFC Energy GF-BAT-04</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/28/01.jpg?v=2" alt=""><img loading="lazy" src="photos/28/02.jpg?v=2" alt=""></div>
   </div>
@@ -641,18 +593,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g29" aria-label="Pokaż zdjęcia: Akumulatory LiPo 11,1V 1000 mAh Specna Arms (4 szt.)">
     <img loading="lazy" src="photos/29/01.jpg?v=2" alt="Akumulatory LiPo 11,1V 1000 mAh Specna Arms (4 szt.)">
     <span class="num">№29</span>
-    
+    <span class="more">+1</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Akumulatory</span></div>
     <h3>Akumulatory LiPo 11,1V 1000 mAh Specna Arms (4 szt.)</h3>
     <div class="meta"></div>
-    <div class="price">70 zł/szt × 4 = 280 zł</div>
-    <p class="desc">Cztery akumulatory LiPo 11,1 V 1000 mAh Specna Arms — kompaktowe pakiety do replik, gdy liczy się miejsce w kolbie i szybki start. Zestaw na zapas lub do wymiany wysłużonych ogniw; na części sztuk oznaczenia magazynowe (np. 128). Stan: używane, widoczne ślady użytkowania; bez testu. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">309 zł</div>
+    <p class="desc">Cztery akumulatory LiPo 11,1 V 1000 mAh Specna Arms — kompaktowe pakiety do replik, gdy liczy się miejsce w kolbie i szybki start. Zestaw na zapas lub do wymiany wysłużonych ogniw; na części sztuk oznaczenia magazynowe (np. 128). Stan: używane, widoczne ślady użytkowania; bez testu. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>widoczne ślady użytkowania; stan nie był testowany</dd>
-      <dt>W zestawie</dt><dd>4 szt. akumulatorów LiPo 11,1V 1000 mAh Specna Arms</dd>
+      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>widoczne ślady użytkowania; stan nie był testowany</dd><dt>W zestawie</dt><dd>4 szt. akumulatorów LiPo 11,1V 1000 mAh Specna Arms</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/29/01.jpg?v=2" alt=""><img loading="lazy" src="photos/29/02.jpg?v=2" alt=""></div>
   </div>
@@ -661,18 +611,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g30" aria-label="Pokaż zdjęcia: Akumulatory LiPo 7,4V Specna Arms 1200/2000 mAh (4 szt.)">
     <img loading="lazy" src="photos/30/01.jpg?v=2" alt="Akumulatory LiPo 7,4V Specna Arms 1200/2000 mAh (4 szt.)">
     <span class="num">№30</span>
-    <span class="more">+2</span>
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Akumulatory</span></div>
     <h3>Akumulatory LiPo 7,4V Specna Arms 1200/2000 mAh (4 szt.)</h3>
     <div class="meta"></div>
-    <div class="price">40 zł/szt × 4 = 160 zł</div>
-    <p class="desc">Cztery akumulatory LiPo 7,4 V: trzy 1200 mAh (w tym Specna Arms 1200 mAh 20C/40C) i jeden Specna Arms 2000 mAh 15C/30C (SA-BAT-141-T). Uniwersalny zestaw do replik na mniejsze i większe pakiety — na część sztuk oznaczenia magazynowe (np. 125, 130). Stan: używane, widoczne ślady użytkowania; bez testu. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">189 zł</div>
+    <p class="desc">Cztery akumulatory LiPo 7,4 V: trzy 1200 mAh (w tym Specna Arms 1200 mAh 20C/40C) i jeden Specna Arms 2000 mAh 15C/30C (SA-BAT-141-T). Uniwersalny zestaw do replik na mniejsze i większe pakiety — na część sztuk oznaczenia magazynowe (np. 125, 130). Stan: używane, widoczne ślady użytkowania; bez testu. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>widoczne ślady użytkowania; stan nie był testowany</dd>
-      <dt>W zestawie</dt><dd>4 szt. akumulatorów LiPo 7,4V: 3× 1200 mAh (w tym Specna Arms) oraz 1× Specna Arms 2000 mAh (SA-BAT-141-T)</dd>
+      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>widoczne ślady użytkowania; stan nie był testowany</dd><dt>W zestawie</dt><dd>4 szt. akumulatorów LiPo 7,4V: 3× 1200 mAh (w tym Specna Arms) oraz 1× Specna Arms 2000 mAh (SA-BAT-141-T)</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/30/01.jpg?v=2" alt=""><img loading="lazy" src="photos/30/02.jpg?v=2" alt=""><img loading="lazy" src="photos/30/03.jpg?v=2" alt=""><img loading="lazy" src="photos/30/04.jpg?v=2" alt=""></div>
   </div>
@@ -681,18 +629,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g31" aria-label="Pokaż zdjęcia: Ładowarki iMAX B6AC Dual Power – 4 szt.">
     <img loading="lazy" src="photos/31/01.jpg?v=2" alt="Ładowarki iMAX B6AC Dual Power – 4 szt.">
     <span class="num">№31</span>
-    
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Ładowarki</span></div>
     <h3>Ładowarki iMAX B6AC Dual Power – 4 szt.</h3>
     <div class="meta"></div>
-    <div class="price">90 zł/szt × 4 = 360 zł</div>
-    <p class="desc">Cztery ładowarki iMAX B6AC Dual Power — procesorowe ładowarki/rozładowywarki z wbudowanym zasilaczem. Obsłużą LiIon/LiPo/LiFe (1–6 ogniw), NiCd/NiMH (1–15 ogniw) oraz Pb (2–20 V), więc jednym urządzeniem ogarniesz cały swój arsenał. Stan: używane, widoczne ślady użytkowania; bez testu. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">389 zł</div>
+    <p class="desc">Cztery ładowarki iMAX B6AC Dual Power — procesorowe ładowarki/rozładowywarki z wbudowanym zasilaczem. Obsłużą LiIon/LiPo/LiFe (1–6 ogniw), NiCd/NiMH (1–15 ogniw) oraz Pb (2–20 V), więc jednym urządzeniem ogarniesz cały swój arsenał. Stan: używane, widoczne ślady użytkowania; bez testu. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>widoczne ślady użytkowania; stan nie był testowany</dd>
-      <dt>W zestawie</dt><dd>4 szt. ładowarek iMAX B6AC Dual Power z wbudowanym zasilaczem</dd>
+      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>widoczne ślady użytkowania; stan nie był testowany</dd><dt>W zestawie</dt><dd>4 szt. ładowarek iMAX B6AC Dual Power z wbudowanym zasilaczem</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/31/01.jpg?v=2" alt=""><img loading="lazy" src="photos/31/02.jpg?v=2" alt=""><img loading="lazy" src="photos/31/03.jpg?v=2" alt=""><img loading="lazy" src="photos/31/04.jpg?v=2" alt=""></div>
   </div>
@@ -701,18 +647,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g32" aria-label="Pokaż zdjęcia: Ładowarki Redox GAMMA – 2 szt. (jedna z błędem) – cena za zestaw">
     <img loading="lazy" src="photos/32/01.jpg?v=2" alt="Ładowarki Redox GAMMA – 2 szt. (jedna z błędem) – cena za zestaw">
     <span class="num">№32</span>
-    
+    <span class="more">+2</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Ładowarki</span><span class="badge b-warn">uwaga: defekt</span></div>
     <h3>Ładowarki Redox GAMMA – 2 szt. (jedna z błędem) – cena za zestaw</h3>
     <div class="meta"></div>
-    <div class="price">75 zł/szt × 2 = 150 zł</div>
-    <p class="desc">Dwie ładowarki Redox GAMMA z wbudowanym zasilaczem w cenie jednej. Pierwsza sprawna, druga nie działa i wyświetla błąd (do sprawdzenia) — może przydać się na części lub jako dawca obudowy i złączy. Stan: używane, widoczne ślady użytkowania. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">179 zł</div>
+    <p class="desc">Dwie ładowarki Redox GAMMA z wbudowanym zasilaczem w cenie jednej. Pierwsza sprawna, druga nie działa i wyświetla błąd (do sprawdzenia) — może przydać się na części lub jako dawca obudowy i złączy. Stan: używane, widoczne ślady użytkowania. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>jedna z dwóch ładowarek nie działa i wyświetla błąd (wymaga sprawdzenia/testu); druga nie była testowana; widoczne ślady użytkowania</dd>
-      <dt>W zestawie</dt><dd>2 szt. ładowarek Redox GAMMA (jedna z błędem, jedna bez zgłoszonych usterek)</dd>
+      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>jedna z dwóch ładowarek nie działa i wyświetla błąd (wymaga sprawdzenia/testu); druga nie była testowana; widoczne ślady użytkowania</dd><dt>W zestawie</dt><dd>2 szt. ładowarek Redox GAMMA (jedna z błędem, jedna bez zgłoszonych usterek)</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/32/01.jpg?v=2" alt=""><img loading="lazy" src="photos/32/02.jpg?v=2" alt=""><img loading="lazy" src="photos/32/03.jpg?v=2" alt=""></div>
   </div>
@@ -721,18 +665,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g33" aria-label="Pokaż zdjęcia: Ładowarki Specna Arms EASY LiPo – 4 szt.">
     <img loading="lazy" src="photos/33/01.jpg?v=2" alt="Ładowarki Specna Arms EASY LiPo – 4 szt.">
     <span class="num">№33</span>
-    
+    <span class="more">+1</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Ładowarki</span></div>
     <h3>Ładowarki Specna Arms EASY LiPo – 4 szt.</h3>
     <div class="meta"></div>
-    <div class="price">30 zł/szt × 4 = 120 zł</div>
-    <p class="desc">Cztery ładowarki Specna Arms EASY LiPo (800 mA, zasilanie 110–240 V AC) do pakietów 7,4 V i 11,1 V z funkcją balanced charge. Proste w obsłudze, z czytelnymi diodami LED — idealne jako zapas do domu lub torba na poligon. Stan: używane, widoczne ślady użytkowania; bez testu. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 33 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <div class="price">149 zł</div>
+    <p class="desc">Cztery ładowarki Specna Arms EASY LiPo (800 mA, zasilanie 110–240 V AC) do pakietów 7,4 V i 11,1 V z funkcją balanced charge. Proste w obsłudze, z czytelnymi diodami LED — idealne jako zapas do domu lub torba na poligon. Stan: używane, widoczne ślady użytkowania; bez testu. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Cała partia 32 pozycji z tej likwidacji jest dostępna również jako jeden lot (MIX). Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania</dd>
-      <dt>Usterki</dt><dd>widoczne ślady użytkowania; stan nie był testowany</dd>
-      <dt>W zestawie</dt><dd>4 szt. ładowarek Specna Arms EASY LiPo (800 mA)</dd>
+      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania</dd><dt>Usterki</dt><dd>widoczne ślady użytkowania; stan nie był testowany</dd><dt>W zestawie</dt><dd>4 szt. ładowarek Specna Arms EASY LiPo (800 mA)</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/33/01.jpg?v=2" alt=""><img loading="lazy" src="photos/33/02.jpg?v=2" alt=""></div>
   </div>
@@ -741,18 +683,16 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g34" aria-label="Pokaż zdjęcia: Skrzynie amunicyjne drewniane wojskowe (3 szt.) – używane">
     <img loading="lazy" src="photos/34/01.jpg?v=2" alt="Skrzynie amunicyjne drewniane wojskowe (3 szt.) – używane">
     <span class="num">№34</span>
-    
+    <span class="more">+1</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Skrzynie amunicyjne</span></div>
     <h3>Skrzynie amunicyjne drewniane wojskowe (3 szt.) – używane</h3>
     <div class="meta">ozn. K 03 08-21, W11-14-21</div>
-    <div class="price">30 zł/szt × 3 = 90 zł</div>
+    <div class="price">129 zł</div>
     <p class="desc">Trzy drewniane skrzynie amunicyjne prosto z wojskowego magazynu (demobil) — z metalowymi okuciami i zapięciem, z fabrycznymi oznaczeniami: „K 03 08-21 / 197 / N53IL 07 / 5,56 mm nb / Z poc RS / 1600 szt.”, „W11-14-21 / ME KU S.A. / 5,56x45mm / poc. RS / 1600 szt.”, „W01-14-21 / BUMAR AMUNICJA / 5,56x45mm / poc. RS / 1600 szt.”. Idealne na przechowywanie sprzętu, rekwizyt do scenariusza albo loftowy mebel z historią. Stan: używane, widoczne ślady użytkowania, ślady demobilu. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania (demobil)</dd>
-      <dt>Usterki</dt><dd>brak zgłoszonych usterek; widoczne ślady użytkowania, ślady demobilu</dd>
-      <dt>W zestawie</dt><dd>3 szt. drewnianych skrzyń amunicyjnych z okuciami metalowymi i zapięciem — jak na zdjęciach</dd>
+      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania (demobil)</dd><dt>Usterki</dt><dd>brak zgłoszonych usterek; widoczne ślady użytkowania, ślady demobilu</dd><dt>W zestawie</dt><dd>3 szt. drewnianych skrzyń amunicyjnych z okuciami metalowymi i zapięciem — jak na zdjęciach</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/34/01.jpg?v=2" alt=""><img loading="lazy" src="photos/34/02.jpg?v=2" alt=""></div>
   </div>
@@ -761,22 +701,93 @@ footer a { color:#fff; }
   <button class="cover" type="button" data-g="g35" aria-label="Pokaż zdjęcia: Skrzynki amunicyjne metalowe wojskowe (4 szt.) – używane">
     <img loading="lazy" src="photos/35/01.jpg?v=2" alt="Skrzynki amunicyjne metalowe wojskowe (4 szt.) – używane">
     <span class="num">№35</span>
-    
+    <span class="more">+3</span>
   </button>
   <div class="body">
     <div class="top"><span class="badge">Skrzynie amunicyjne</span></div>
     <h3>Skrzynki amunicyjne metalowe wojskowe (4 szt.) – używane</h3>
     <div class="meta">ozn. 5,56 nb, 7,62 + 9</div>
-    <div class="price">50 zł/szt × 4 = 200 zł</div>
+    <div class="price">239 zł</div>
     <p class="desc">Cztery metalowe skrzynki amunicyjne (demobil), zielone, zamykane, z uchwytami — solidne pudełka na amunicję, akcesoria ASG i wszystko, co trzeba mieć pod ręką na poligonie. Na skrzynkach etykiety z punktu skupu (m.in. „5,56 nb”, „7,62 + 9”, masa 8 kg, nr 1216). Stan: używane, widoczne ślady użytkowania, ślady demobilu. Sprzedaż z likwidacji firmy — faktura dostępna na życzenie. Zapraszamy do zapoznania się z innymi naszymi produktami.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
     <dl>
-      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania (demobil)</dd>
-      <dt>Usterki</dt><dd>brak zgłoszonych usterek; widoczne ślady użytkowania, ślady demobilu</dd>
-      <dt>W zestawie</dt><dd>4 szt. metalowych skrzynek amunicyjnych (zielone, zamykane, z uchwytami) — jak na zdjęciach</dd>
+      <dt>Stan</dt><dd>używane, widoczne ślady użytkowania (demobil)</dd><dt>Usterki</dt><dd>brak zgłoszonych usterek; widoczne ślady użytkowania, ślady demobilu</dd><dt>W zestawie</dt><dd>4 szt. metalowych skrzynek amunicyjnych (zielone, zamykane, z uchwytami) — jak na zdjęciach</dd>
     </dl>
     <div class="gal"><img loading="lazy" src="photos/35/01.jpg?v=2" alt=""><img loading="lazy" src="photos/35/02.jpg?v=2" alt=""><img loading="lazy" src="photos/35/03.jpg?v=2" alt=""><img loading="lazy" src="photos/35/04.jpg?v=2" alt=""></div>
   </div>
-</article></main>
+</article>
+<article class="card" data-cat="mag" data-bn="36">
+  <button class="cover" type="button" data-g="g36" aria-label="Pokaż zdjęcia: Magazynki ASG S-Mag Hi-Cap 430 kulek AK seria J – czarny, używany">
+    <img loading="lazy" src="photos/36/01.jpg?v=2" alt="Magazynki ASG S-Mag Hi-Cap 430 kulek AK seria J – czarny, używany">
+    <span class="num">№36</span>
+    <span class="more">+2</span>
+  </button>
+  <div class="body">
+    <div class="top"><span class="badge">Magazynki</span></div>
+    <h3>Magazynki ASG S-Mag Hi-Cap 430 kulek AK seria J – czarny, używany</h3>
+    <div class="meta">nr inw. np. 191, 223 · dostępne: 48 szt.</div>
+    <div class="price">39 zł/szt × 48 = 1 872 zł</div>
+    <p class="desc">Magazynek ASG S-Mag Hi-Cap 430 kulek do replik AK – czarny, używany, sprawny. Sprzedaję pojedyncze sztuki z partii 48 magazynków Specna Arms S-Mag. Towar pochodzi z likwidacji firmy. Każdy egzemplarz był używany i ma namalowany numer inwentarzowy na korpusie, np. 191, 223. Wysyłka obejmuje losową sztukę z partii. Magazynki były testowane w rzeczywistej grze i działają prawidłowo. Kompatybilność: repliki AK w standardzie Tokyo Marui, m.in. Specna Arms seria SA-J, Cyma CM.028, CM.040, CM.048, LCT i Arcturus. Pojemność 430 kulek, typ Hi-Cap, korpus polimerowy, kolor czarny, producent Specna Arms.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <dl>
+      <dt>Stan</dt><dd>używane, sprawne, widoczne ślady użytkowania i malowany numer inwentarzowy</dd><dt>Usterki</dt><dd>brak zgłoszonych usterek; każdy egzemplarz testowany w grze</dd><dt>W zestawie</dt><dd>1 magazynek (losowa sztuka z partii)</dd>
+    </dl>
+    <div class="gal"><img loading="lazy" src="photos/36/01.jpg?v=2" alt=""><img loading="lazy" src="photos/36/02.jpg?v=2" alt=""><img loading="lazy" src="photos/36/03.jpg?v=2" alt=""></div>
+  </div>
+</article>
+<article class="card" data-cat="mag" data-bn="37">
+  <button class="cover" type="button" data-g="g37" aria-label="Pokaż zdjęcia: Magazynki ASG stalowe Hi-Cap do MP5 – czarne, używane">
+    <img loading="lazy" src="photos/37/01.jpg?v=2" alt="Magazynki ASG stalowe Hi-Cap do MP5 – czarne, używane">
+    <span class="num">№37</span>
+    <span class="more">+2</span>
+  </button>
+  <div class="body">
+    <div class="top"><span class="badge">Magazynki</span></div>
+    <h3>Magazynki ASG stalowe Hi-Cap do MP5 – czarne, używane</h3>
+    <div class="meta">nr inw. np. 244, 253 · dostępne: 10 szt.</div>
+    <div class="price">39 zł/szt × 10 = 390 zł</div>
+    <p class="desc">Magazynek ASG stalowy Hi-Cap do MP5 – czarny, używany, sprawny. Sprzedaję pojedyncze sztuki z partii 10 magazynków stalowych do replik MP5. Towar pochodzi z likwidacji firmy. Każdy egzemplarz był używany i ma namalowany numer inwentarzowy na korpusie, np. 244, 253. Wysyłka obejmuje losową sztukę z partii. Magazynki były testowane w rzeczywistej grze i działają prawidłowo. Kompatybilność: repliki MP5 w standardzie Tokyo Marui. Typ Hi-Cap, korpus stalowy, kolor czarny.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <dl>
+      <dt>Stan</dt><dd>używane, sprawne, drobne rysy i przetarcia powłoki</dd><dt>Usterki</dt><dd>brak zgłoszonych usterek; każdy egzemplarz testowany w grze</dd><dt>W zestawie</dt><dd>1 magazynek (losowa sztuka z partii)</dd>
+    </dl>
+    <div class="gal"><img loading="lazy" src="photos/37/01.jpg?v=2" alt=""><img loading="lazy" src="photos/37/02.jpg?v=2" alt=""><img loading="lazy" src="photos/37/03.jpg?v=2" alt=""></div>
+  </div>
+</article>
+<article class="card" data-cat="mag" data-bn="38">
+  <button class="cover" type="button" data-g="g38" aria-label="Pokaż zdjęcia: Magazynki ASG S-Mag Hi-Cap do M4/M16 STANAG – czarne, używane">
+    <img loading="lazy" src="photos/38/01.jpg?v=2" alt="Magazynki ASG S-Mag Hi-Cap do M4/M16 STANAG – czarne, używane">
+    <span class="num">№38</span>
+    <span class="more">+2</span>
+  </button>
+  <div class="body">
+    <div class="top"><span class="badge">Magazynki</span></div>
+    <h3>Magazynki ASG S-Mag Hi-Cap do M4/M16 STANAG – czarne, używane</h3>
+    <div class="meta">nr inw. 259, 260, 261, 262 · dostępne: 4 szt.</div>
+    <div class="price">39 zł/szt × 4 = 156 zł</div>
+    <p class="desc">Magazynek ASG S-Mag Hi-Cap do M4/M16 – czarny, używany, sprawny. Sprzedaję pojedyncze sztuki z partii 4 magazynków do replik M4/M16. Każdy egzemplarz był używany i ma malowany numer inwentarzowy: 259, 260, 261, 262. Wysyłka obejmuje losową sztukę z partii. Trzy sztuki (259, 261, 262) to S-Mag z waflą i oznaczeniem 5.56mm x45; jedna sztuka (260) to wariant gładki, bez wafla. Magazynki były testowane w grze i działają prawidłowo. Kompatybilność: repliki M4, M16 i inne w standardzie STANAG.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <dl>
+      <dt>Stan</dt><dd>używane, sprawne, rysy i przetarcia korpusu</dd><dt>Usterki</dt><dd>brak zgłoszonych usterek; każdy egzemplarz testowany w grze</dd><dt>W zestawie</dt><dd>1 magazynek (losowa sztuka z partii)</dd>
+    </dl>
+    <div class="gal"><img loading="lazy" src="photos/38/01.jpg?v=2" alt=""><img loading="lazy" src="photos/38/02.jpg?v=2" alt=""><img loading="lazy" src="photos/38/03.jpg?v=2" alt=""></div>
+  </div>
+</article>
+<article class="card" data-cat="mag" data-bn="39">
+  <button class="cover" type="button" data-g="g39" aria-label="Pokaż zdjęcia: Magazynek ASG AK ożebrowany Hi-Cap – czarny, używany (nr 265)">
+    <img loading="lazy" src="photos/39/01.jpg?v=2" alt="Magazynek ASG AK ożebrowany Hi-Cap – czarny, używany (nr 265)">
+    <span class="num">№39</span>
+    
+  </button>
+  <div class="body">
+    <div class="top"><span class="badge">Magazynki</span></div>
+    <h3>Magazynek ASG AK ożebrowany Hi-Cap – czarny, używany (nr 265)</h3>
+    <div class="meta">nr inw. 265 · dostępne: 1 szt.</div>
+    <div class="price">39 zł</div>
+    <p class="desc">Magazynek ASG AK ożebrowany Hi-Cap – czarny, używany, sprawny. Sprzedaję jeden magazynek z likwidacji firmy, numer inwentarzowy 265. Egzemplarz był używany, ma drobne ślady użytkowania korpusu i był testowany w rzeczywistej grze. Kompatybilność: repliki AK w standardzie Tokyo Marui. Typ Hi-Cap, korpus polimerowy z żebrowaniem, kolor czarny.</p><button class="morebtn" type="button">Czytaj więcej ▾</button>
+    <dl>
+      <dt>Stan</dt><dd>używany, sprawny, drobne ślady użytkowania korpusu</dd><dt>Usterki</dt><dd>brak zgłoszonych usterek; testowany w grze</dd><dt>W zestawie</dt><dd>1 magazynek (nr 265)</dd>
+    </dl>
+    <div class="gal"><img loading="lazy" src="photos/39/01.jpg?v=2" alt=""></div>
+  </div>
+</article>
+</main>
 </div>
 <div class="lb" id="lb" role="dialog" aria-modal="true">
   <button class="close" type="button" aria-label="Zamknij">×</button>
@@ -786,19 +797,19 @@ footer a { color:#fff; }
   <button class="nav next" type="button" aria-label="Następne">›</button>
 </div>
 <footer><div class="wrap">
-  <div><b style="color:#fff">CampScout - Volodymyr Shevchenko</b> · ul. Nowa 19, 63-430 Odolanów · NIP 6222847059</div>
-  <div>Sprzedaż z likwidacji firmy. Faktura dostępna na życzenie. · WhatsApp / tel. <a href="https://wa.me/48573134144">+48 573 134 144</a> · <a href="mailto:admin@campscout.eu">admin@campscout.eu</a></div>
+  <div><b style="color:#fff">CampScout - Volodymyr Shevchenko</b> · NIP 6222847059</div>
+  <div>Sprzedaż z likwidacji firmy. Faktura dostępna na życzenie. · WhatsApp / tel. <a href="https://wa.me/48573134144">+48 573 134 144</a> · <a href="mailto:admin@campscout.team">admin@campscout.team</a></div>
   <div>Repliki ASG — sprzedaż wyłącznie osobom pełnoletnim (18+). Wideo z pracy modeli oraz dodatkowe zdjęcia na życzenie.</div>
 </div></footer>
 <script>
-const GAL = {"g1": ["photos/01/01.jpg?v=2", "photos/01/02.jpg?v=2", "photos/01/03.jpg?v=2", "photos/01/04.jpg?v=2", "photos/01/05.jpg?v=2", "photos/01/06.jpg?v=2"], "g2": ["photos/02/01.jpg?v=2", "photos/02/02.jpg?v=2", "photos/02/03.jpg?v=2", "photos/02/04.jpg?v=2", "photos/02/05.jpg?v=2", "photos/02/06.jpg?v=2", "photos/02/07.jpg?v=2"], "g3": ["photos/03/01.jpg?v=2", "photos/03/02.jpg?v=2", "photos/03/03.jpg?v=2", "photos/03/04.jpg?v=2", "photos/03/05.jpg?v=2", "photos/03/06.jpg?v=2", "photos/03/07.jpg?v=2", "photos/03/08.jpg?v=2"], "g4": ["photos/04/01.jpg?v=2", "photos/04/02.jpg?v=2", "photos/04/03.jpg?v=2", "photos/04/04.jpg?v=2", "photos/04/05.jpg?v=2", "photos/04/06.jpg?v=2"], "g5": ["photos/05/01.jpg?v=2", "photos/05/02.jpg?v=2", "photos/05/03.jpg?v=2", "photos/05/04.jpg?v=2", "photos/05/05.jpg?v=2", "photos/05/06.jpg?v=2"], "g6": ["photos/06/01.jpg?v=2", "photos/06/02.jpg?v=2", "photos/06/03.jpg?v=2", "photos/06/04.jpg?v=2", "photos/06/05.jpg?v=2", "photos/06/06.jpg?v=2"], "g7": ["photos/07/01.jpg?v=2", "photos/07/02.jpg?v=2", "photos/07/03.jpg?v=2", "photos/07/04.jpg?v=2", "photos/07/05.jpg?v=2"], "g8": ["photos/08/01.jpg?v=2", "photos/08/02.jpg?v=2", "photos/08/03.jpg?v=2", "photos/08/04.jpg?v=2", "photos/08/05.jpg?v=2", "photos/08/06.jpg?v=2"], "g9": ["photos/09/01.jpg?v=2", "photos/09/02.jpg?v=2", "photos/09/03.jpg?v=2", "photos/09/04.jpg?v=2", "photos/09/05.jpg?v=2", "photos/09/06.jpg?v=2", "photos/09/07.jpg?v=2"], "g10": ["photos/10/01.jpg?v=2", "photos/10/02.jpg?v=2", "photos/10/03.jpg?v=2", "photos/10/04.jpg?v=2", "photos/10/05.jpg?v=2", "photos/10/06.jpg?v=2"], "g11": ["photos/11/01.jpg?v=2", "photos/11/02.jpg?v=2", "photos/11/03.jpg?v=2", "photos/11/04.jpg?v=2", "photos/11/05.jpg?v=2"], "g12": ["photos/12/01.jpg?v=2", "photos/12/02.jpg?v=2", "photos/12/03.jpg?v=2", "photos/12/04.jpg?v=2", "photos/12/05.jpg?v=2"], "g13": ["photos/13/01.jpg?v=2", "photos/13/02.jpg?v=2", "photos/13/03.jpg?v=2", "photos/13/04.jpg?v=2", "photos/13/05.jpg?v=2"], "g14": ["photos/14/01.jpg?v=2", "photos/14/02.jpg?v=2", "photos/14/03.jpg?v=2", "photos/14/04.jpg?v=2", "photos/14/05.jpg?v=2", "photos/14/06.jpg?v=2", "photos/14/07.jpg?v=2", "photos/14/08.jpg?v=2", "photos/14/09.jpg?v=2"], "g15": ["photos/15/01.jpg?v=2", "photos/15/02.jpg?v=2", "photos/15/03.jpg?v=2", "photos/15/04.jpg?v=2", "photos/15/05.jpg?v=2", "photos/15/06.jpg?v=2"], "g16": ["photos/16/01.jpg?v=2", "photos/16/02.jpg?v=2", "photos/16/03.jpg?v=2", "photos/16/04.jpg?v=2", "photos/16/05.jpg?v=2", "photos/16/06.jpg?v=2"], "g17": ["photos/17/01.jpg?v=2", "photos/17/02.jpg?v=2", "photos/17/03.jpg?v=2", "photos/17/04.jpg?v=2", "photos/17/05.jpg?v=2"], "g18": ["photos/18/01.jpg?v=2", "photos/18/02.jpg?v=2", "photos/18/03.jpg?v=2", "photos/18/04.jpg?v=2", "photos/18/05.jpg?v=2", "photos/18/06.jpg?v=2", "photos/18/07.jpg?v=2"], "g19": ["photos/19/01.jpg?v=2", "photos/19/02.jpg?v=2", "photos/19/03.jpg?v=2", "photos/19/04.jpg?v=2", "photos/19/05.jpg?v=2"], "g20": ["photos/20/01.jpg?v=2", "photos/20/02.jpg?v=2", "photos/20/03.jpg?v=2", "photos/20/04.jpg?v=2", "photos/20/05.jpg?v=2", "photos/20/06.jpg?v=2"], "g21": ["photos/21/01.jpg?v=2", "photos/21/02.jpg?v=2", "photos/21/03.jpg?v=2", "photos/21/04.jpg?v=2", "photos/21/05.jpg?v=2"], "g22": ["photos/22/01.jpg?v=2", "photos/22/02.jpg?v=2", "photos/22/03.jpg?v=2", "photos/22/04.jpg?v=2", "photos/22/05.jpg?v=2", "photos/22/06.jpg?v=2"], "g23": ["photos/23/01.jpg?v=2", "photos/23/02.jpg?v=2", "photos/23/03.jpg?v=2", "photos/23/04.jpg?v=2", "photos/23/05.jpg?v=2", "photos/23/06.jpg?v=2", "photos/23/07.jpg?v=2"], "g24": ["photos/24/01.jpg?v=2", "photos/24/02.jpg?v=2", "photos/24/03.jpg?v=2", "photos/24/04.jpg?v=2"], "g25": ["photos/25/01.jpg?v=2", "photos/25/02.jpg?v=2", "photos/25/03.jpg?v=2", "photos/25/04.jpg?v=2", "photos/25/05.jpg?v=2", "photos/25/06.jpg?v=2"], "g26": ["photos/26/01.jpg?v=2", "photos/26/02.jpg?v=2", "photos/26/03.jpg?v=2", "photos/26/04.jpg?v=2", "photos/26/05.jpg?v=2", "photos/26/06.jpg?v=2", "photos/26/07.jpg?v=2", "photos/26/08.jpg?v=2", "photos/26/09.jpg?v=2"], "g27": ["photos/27/01.jpg?v=2", "photos/27/02.jpg?v=2"], "g28": ["photos/28/01.jpg?v=2", "photos/28/02.jpg?v=2"], "g29": ["photos/29/01.jpg?v=2", "photos/29/02.jpg?v=2"], "g30": ["photos/30/01.jpg?v=2", "photos/30/02.jpg?v=2", "photos/30/03.jpg?v=2", "photos/30/04.jpg?v=2", "photos/30/05.jpg?v=2", "photos/30/06.jpg?v=2"], "g31": ["photos/31/01.jpg?v=2", "photos/31/02.jpg?v=2", "photos/31/03.jpg?v=2", "photos/31/04.jpg?v=2"], "g32": ["photos/32/01.jpg?v=2", "photos/32/02.jpg?v=2", "photos/32/03.jpg?v=2"], "g33": ["photos/33/01.jpg?v=2", "photos/33/02.jpg?v=2"], "g34": ["photos/34/01.jpg?v=2", "photos/34/02.jpg?v=2"], "g35": ["photos/35/01.jpg?v=2", "photos/35/02.jpg?v=2", "photos/35/03.jpg?v=2", "photos/35/04.jpg?v=2"]};
+const GAL = {"g1": ["photos/01/01.jpg?v=2", "photos/01/02.jpg?v=2", "photos/01/03.jpg?v=2", "photos/01/04.jpg?v=2"], "g2": ["photos/02/01.jpg?v=2", "photos/02/02.jpg?v=2", "photos/02/03.jpg?v=2", "photos/02/04.jpg?v=2"], "g3": ["photos/03/01.jpg?v=2", "photos/03/02.jpg?v=2", "photos/03/03.jpg?v=2", "photos/03/04.jpg?v=2"], "g4": ["photos/04/01.jpg?v=2", "photos/04/02.jpg?v=2", "photos/04/03.jpg?v=2", "photos/04/04.jpg?v=2"], "g5": ["photos/05/01.jpg?v=2", "photos/05/02.jpg?v=2", "photos/05/03.jpg?v=2", "photos/05/04.jpg?v=2"], "g6": ["photos/06/01.jpg?v=2", "photos/06/02.jpg?v=2", "photos/06/03.jpg?v=2", "photos/06/04.jpg?v=2"], "g7": ["photos/07/01.jpg?v=2", "photos/07/02.jpg?v=2", "photos/07/03.jpg?v=2", "photos/07/04.jpg?v=2"], "g8": ["photos/08/01.jpg?v=2", "photos/08/02.jpg?v=2", "photos/08/03.jpg?v=2", "photos/08/04.jpg?v=2"], "g9": ["photos/09/01.jpg?v=2", "photos/09/02.jpg?v=2", "photos/09/03.jpg?v=2", "photos/09/04.jpg?v=2"], "g10": ["photos/10/01.jpg?v=2", "photos/10/02.jpg?v=2", "photos/10/03.jpg?v=2", "photos/10/04.jpg?v=2"], "g11": ["photos/11/01.jpg?v=2", "photos/11/02.jpg?v=2", "photos/11/03.jpg?v=2", "photos/11/04.jpg?v=2"], "g12": ["photos/12/01.jpg?v=2", "photos/12/02.jpg?v=2", "photos/12/03.jpg?v=2", "photos/12/04.jpg?v=2"], "g13": ["photos/13/01.jpg?v=2", "photos/13/02.jpg?v=2", "photos/13/03.jpg?v=2", "photos/13/04.jpg?v=2"], "g14": ["photos/14/01.jpg?v=2", "photos/14/02.jpg?v=2", "photos/14/03.jpg?v=2", "photos/14/04.jpg?v=2"], "g15": ["photos/15/01.jpg?v=2", "photos/15/02.jpg?v=2", "photos/15/03.jpg?v=2", "photos/15/04.jpg?v=2"], "g16": ["photos/16/01.jpg?v=2", "photos/16/02.jpg?v=2", "photos/16/03.jpg?v=2", "photos/16/04.jpg?v=2"], "g17": ["photos/17/01.jpg?v=2", "photos/17/02.jpg?v=2", "photos/17/03.jpg?v=2", "photos/17/04.jpg?v=2"], "g18": ["photos/18/01.jpg?v=2", "photos/18/02.jpg?v=2", "photos/18/03.jpg?v=2", "photos/18/04.jpg?v=2"], "g19": ["photos/19/01.jpg?v=2", "photos/19/02.jpg?v=2", "photos/19/03.jpg?v=2", "photos/19/04.jpg?v=2"], "g20": ["photos/20/01.jpg?v=2", "photos/20/02.jpg?v=2", "photos/20/03.jpg?v=2", "photos/20/04.jpg?v=2"], "g21": ["photos/21/01.jpg?v=2", "photos/21/02.jpg?v=2", "photos/21/03.jpg?v=2", "photos/21/04.jpg?v=2"], "g22": ["photos/22/01.jpg?v=2", "photos/22/02.jpg?v=2", "photos/22/03.jpg?v=2", "photos/22/04.jpg?v=2"], "g23": ["photos/23/01.jpg?v=2", "photos/23/02.jpg?v=2", "photos/23/03.jpg?v=2", "photos/23/04.jpg?v=2"], "g24": ["photos/24/01.jpg?v=2", "photos/24/02.jpg?v=2", "photos/24/03.jpg?v=2", "photos/24/04.jpg?v=2"], "g25": ["photos/25/01.jpg?v=2", "photos/25/02.jpg?v=2", "photos/25/03.jpg?v=2", "photos/25/04.jpg?v=2"], "g26": ["photos/26/01.jpg?v=2", "photos/26/02.jpg?v=2", "photos/26/03.jpg?v=2", "photos/26/04.jpg?v=2"], "g27": ["photos/27/01.jpg?v=2", "photos/27/02.jpg?v=2"], "g28": ["photos/28/01.jpg?v=2", "photos/28/02.jpg?v=2"], "g29": ["photos/29/01.jpg?v=2", "photos/29/02.jpg?v=2"], "g30": ["photos/30/01.jpg?v=2", "photos/30/02.jpg?v=2", "photos/30/03.jpg?v=2", "photos/30/04.jpg?v=2"], "g31": ["photos/31/01.jpg?v=2", "photos/31/02.jpg?v=2", "photos/31/03.jpg?v=2", "photos/31/04.jpg?v=2"], "g32": ["photos/32/01.jpg?v=2", "photos/32/02.jpg?v=2", "photos/32/03.jpg?v=2"], "g33": ["photos/33/01.jpg?v=2", "photos/33/02.jpg?v=2"], "g34": ["photos/34/01.jpg?v=2", "photos/34/02.jpg?v=2"], "g35": ["photos/35/01.jpg?v=2", "photos/35/02.jpg?v=2", "photos/35/03.jpg?v=2", "photos/35/04.jpg?v=2"], "g36": ["photos/36/01.jpg?v=2", "photos/36/02.jpg?v=2", "photos/36/03.jpg?v=2"], "g37": ["photos/37/01.jpg?v=2", "photos/37/02.jpg?v=2", "photos/37/03.jpg?v=2"], "g38": ["photos/38/01.jpg?v=2", "photos/38/02.jpg?v=2", "photos/38/03.jpg?v=2"], "g39": ["photos/39/01.jpg?v=2"]};
 const cards = [...document.querySelectorAll('.card')];
 const cnt = document.getElementById('count');
 document.querySelectorAll('.morebtn').forEach(b => b.addEventListener('click', () => { const p = b.previousElementSibling; p.classList.toggle('open'); b.textContent = p.classList.contains('open') ? 'Zwiń ▴' : 'Czytaj więcej ▾'; }));
 function applyFilter(f) {
   let n = 0;
   cards.forEach(c => { const ok = f === 'all' || c.dataset.cat === f; c.classList.toggle('hidden', !ok); if (ok) n++; });
-  cnt.textContent = n + ' z ' + cards.length + ' pozycji';
+  cnt.textContent = n + ' z ' + cards.length + ' pozycji · dostępne: ' + cards.filter(c => !c.classList.contains('sold')).length;
   document.querySelectorAll('.chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === f ? 'true' : 'false'));
 }
 document.querySelectorAll('.chip').forEach(b => b.addEventListener('click', () => applyFilter(b.dataset.f)));
@@ -826,6 +837,7 @@ document.querySelector('.lb .prev').addEventListener('click', () => show(idx - 1
 document.querySelector('.lb .next').addEventListener('click', () => show(idx + 1));
 lb.addEventListener('click', (e) => { if (e.target === lb) lb.classList.remove('on'); });
 document.addEventListener('keydown', (e) => { if (!lb.classList.contains('on')) return; if (e.key === 'Escape') lb.classList.remove('on'); if (e.key === 'ArrowLeft') show(idx - 1); if (e.key === 'ArrowRight') show(idx + 1); });
+
 </script>
 </body>
 </html>
